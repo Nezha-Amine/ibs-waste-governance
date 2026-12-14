@@ -1,0 +1,17 @@
+feature,type,known_before_waste
+building_type,categorical,Yes — project attribute known at planning
+city,categorical,Yes — project location known at planning
+construction_method,categorical,Yes — chosen at design stage
+prefab_rate_pct,numeric,Yes — design/BOM attribute
+project_gfa_m2,numeric,Yes — design attribute
+project_floors,numeric,Yes — design attribute
+component_type,categorical,Yes — BOM attribute at order time
+material,categorical,Yes — BOM attribute at order time
+component_weight_kg,numeric,Yes — BOM/spec attribute
+supplier_name,categorical,Yes — known at procurement
+supplier_quality_score,numeric,"CHECK — valid only if from PRIOR supplier history, not current outcome"
+supplier_region,categorical,Yes — known at procurement
+batch_size,numeric,Yes — order quantity known at procurement
+delivery_distance_km,numeric,Yes — supplier-to-site distance known at order
+season,categorical,Yes — delivery window known at scheduling
+project_phase,categorical,Yes — schedule attribute

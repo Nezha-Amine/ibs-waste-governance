@@ -1,0 +1,81 @@
+{
+  "siteA": {
+    "images": 1630,
+    "objects_kept": 6372,
+    "objects_removed": 1268,
+    "per_class": {
+      "wood": 1689,
+      "plastic": 1003,
+      "concrete": 2021,
+      "brick": 1659
+    },
+    "source_classes": [
+      "Brick",
+      "Concrete",
+      "Plastic Bottle",
+      "Reinforcement",
+      "timber"
+    ]
+  },
+  "siteB": {
+    "images": 430,
+    "objects_kept": 3151,
+    "objects_removed": 2262,
+    "per_class": {
+      "plastic": 1245,
+      "wood": 853,
+      "concrete": 892,
+      "gypsum_board": 161
+    },
+    "source_classes": [
+      " background ",
+      "bin",
+      "cb",
+      "cp",
+      "fb",
+      "fd",
+      "hp",
+      "pb",
+      "sp",
+      "st",
+      "wt"
+    ],
+    "coco_images_unmatched": 0
+  },
+  "shared_A": [
+    "brick",
+    "concrete",
+    "plastic",
+    "wood"
+  ],
+  "shared_B": [
+    "concrete",
+    "gypsum_board",
+    "plastic",
+    "wood"
+  ],
+  "codd_ref_images": [
+    573,
+    573
+  ],
+  "mapping_A": {
+    "brick": "brick",
+    "concrete": "concrete",
+    "plastic": "plastic",
+    "plastic bottle": "plastic",
+    "timber": "wood",
+    "wood": "wood"
+  },
+  "mapping_B": {
+    "concrete": "concrete",
+    "cp": "concrete",
+    "timber": "wood",
+    "wt": "wood",
+    "hard plastic": "plastic",
+    "hp": "plastic",
+    "soft plastic": "plastic",
+    "sp": "plastic",
+    "plasterboard": "gypsum_board",
+    "pb": "gypsum_board"
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "0.01": {
+  "wrong_reg": 0.0,
+  "coverage": 84.52,
+  "coverage_nocheck": 91.85,
+  "n": 1697.0
+ },
+ "0.05": {
+  "wrong_reg": 0.02,
+  "coverage": 81.09,
+  "coverage_nocheck": 91.85,
+  "n": 1697.0
+ },
+ "0.1": {
+  "wrong_reg": 0.04,
+  "coverage": 76.9,
+  "coverage_nocheck": 91.85,
+  "n": 1697.0
+ },
+ "0.2": {
+  "wrong_reg": 0.08,
+  "coverage": 68.32,
+  "coverage_nocheck": 91.85,
+  "n": 1697.0
+ },
+ "0.3": {
+  "wrong_reg": 0.17,
+  "coverage": 59.88,
+  "coverage_nocheck": 91.85,
+  "n": 1697.0
+ }
+}

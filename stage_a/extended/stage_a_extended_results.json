@@ -1,0 +1,246 @@
+{
+  "reproduced_test": {
+    "xgboost": {
+      "acc": 0.7765,
+      "auc": 0.8536,
+      "f1": 0.8131,
+      "precision": 0.8435,
+      "recall": 0.7848,
+      "ap": 0.8985,
+      "brier": 0.1545
+    },
+    "random_forest": {
+      "acc": 0.7529,
+      "auc": 0.8371,
+      "f1": 0.8013,
+      "precision": 0.7987,
+      "recall": 0.8038,
+      "ap": 0.8867,
+      "brier": 0.1571
+    }
+  },
+  "bayes_ceiling_test": {
+    "acc": 0.7922,
+    "auc": 0.8687,
+    "f1": 0.8359,
+    "precision": 0.8182,
+    "recall": 0.8544,
+    "ap": 0.9141,
+    "brier": 0.1412,
+    "note": "Bayes-optimal classifier using the true generator probability P(waste_rate>0.02 | features); upper bound for any model on this test set."
+  },
+  "delong": {
+    "xgboost": {
+      "auc": 0.8536,
+      "ci95": [
+        0.8063,
+        0.9009
+      ]
+    },
+    "random_forest": {
+      "auc": 0.8371,
+      "ci95": [
+        0.7875,
+        0.8868
+      ]
+    },
+    "bayes": {
+      "auc": 0.8687,
+      "ci95": [
+        0.8249,
+        0.9124
+      ]
+    },
+    "xgb_vs_rf": {
+      "auc_diff": 0.0164,
+      "p": 0.0567
+    },
+    "bayes_vs_xgb": {
+      "auc_diff": 0.0151,
+      "p": 0.1913
+    }
+  },
+  "baselines_test": {
+    "majority": {
+      "acc": 0.6196,
+      "auc": 0.5
+    },
+    "component_type_prior": {
+      "acc": 0.7922,
+      "auc": 0.8381,
+      "f1": 0.8399,
+      "precision": 0.8035,
+      "recall": 0.8797,
+      "ap": 0.8703,
+      "brier": 0.1536
+    },
+    "logistic_regression": {
+      "acc": 0.7725,
+      "auc": 0.8443,
+      "f1": 0.8199,
+      "precision": 0.8049,
+      "recall": 0.8354,
+      "ap": 0.9006,
+      "brier": 0.1555,
+      "auc_ci95": [
+        0.797,
+        0.8917
+      ]
+    },
+    "xgb_vs_lr": {
+      "auc_diff": 0.0093,
+      "p": 0.3364
+    },
+    "xgb_vs_prior": {
+      "auc_diff": 0.0155,
+      "p": 0.3936
+    }
+  },
+  "fresh_population_20000": {
+    "xgboost_saved_model": {
+      "acc": 0.7651,
+      "auc": 0.8588,
+      "f1": 0.7995,
+      "precision": 0.8199,
+      "recall": 0.78,
+      "ap": 0.8998,
+      "brier": 0.1524,
+      "acc_ci95": [
+        0.7586,
+        0.7715
+      ]
+    },
+    "bayes": {
+      "acc": 0.7933,
+      "auc": 0.8783,
+      "f1": 0.8365,
+      "precision": 0.7966,
+      "recall": 0.8807,
+      "ap": 0.9151,
+      "brier": 0.1365,
+      "acc_ci95": [
+        0.7882,
+        0.7994
+      ]
+    },
+    "positive_rate": 0.6004,
+    "note": "20,000 records from new projects (seed 20261117), never seen in training.",
+    "fraction_of_bayes_accuracy": 0.9645
+  },
+  "learning_curve": {
+    "sizes": [
+      250,
+      500,
+      1020,
+      2000,
+      5000,
+      10000,
+      20000
+    ],
+    "xgb_acc": [
+      0.7157,
+      0.7535,
+      0.7672,
+      0.7689,
+      0.7749,
+      0.7773,
+      0.78
+    ],
+    "xgb_acc_sd": [
+      0.0102,
+      0.006,
+      0.0041,
+      0.0033,
+      0.0024,
+      0.0017,
+      0.0008
+    ],
+    "xgb_auc": [
+      0.8052,
+      0.8434,
+      0.8593,
+      0.8634,
+      0.8722,
+      0.873,
+      0.8747
+    ],
+    "lr_acc": [
+      0.7462,
+      0.7698,
+      0.7842,
+      0.7894,
+      0.7914,
+      0.7924,
+      0.7922
+    ],
+    "lr_acc_sd": [
+      0.0137,
+      0.0043,
+      0.0026,
+      0.0019,
+      0.0012,
+      0.0007,
+      0.0006
+    ],
+    "bayes_acc": 0.7933,
+    "note": "XGBoost uses the saved model's hyperparameters; 5 resamples per size; evaluated on the same 20,000 fresh records."
+  },
+  "distribution_shift": {
+    "imported_suppliers_only": {
+      "n": 7478,
+      "pos_rate": 0.6995,
+      "xgb_acc": 0.8038,
+      "bayes_acc": 0.8256,
+      "xgb_auc": 0.8674
+    },
+    "domestic_suppliers_only": {
+      "n": 12522,
+      "pos_rate": 0.5411,
+      "xgb_acc": 0.7419,
+      "bayes_acc": 0.7741,
+      "xgb_auc": 0.8449
+    },
+    "winter_only": {
+      "n": 4932,
+      "pos_rate": 0.6752,
+      "xgb_acc": 0.7753,
+      "bayes_acc": 0.8074,
+      "xgb_auc": 0.8624
+    },
+    "high_prefab_rate_ge_80": {
+      "n": 3022,
+      "pos_rate": 0.5702,
+      "xgb_acc": 0.7651,
+      "bayes_acc": 0.7836,
+      "xgb_auc": 0.8602
+    },
+    "low_prefab_rate_lt_55": {
+      "n": 2845,
+      "pos_rate": 0.6172,
+      "xgb_acc": 0.7694,
+      "bayes_acc": 0.7923,
+      "xgb_auc": 0.8621
+    }
+  },
+  "generator_units_check": {
+    "component_waste_fraction_mean": 0.0252,
+    "component_waste_fraction_median": 0.0237,
+    "component_waste_fraction_p5_p95": [
+      0.0089,
+      0.0476
+    ],
+    "high_waste_threshold": 0.02,
+    "positive_rate": 0.6196,
+    "note": "waste_rate is a dimensionless component-level fraction (kg wasted per kg of component). It is NOT comparable to site WGR in t/m2 of GFA. The earlier '0.025 t/m2 within range' statement mixed these units and must be removed.",
+    "synthetic_disposition_split_pct": {
+      "Reuse": 78.7,
+      "Recycle": 14.4,
+      "Dispose": 6.8
+    },
+    "lachimpadi_ibs_split_pct": {
+      "Reuse": 87.9,
+      "Recycle": 6.2,
+      "Dispose": 5.9
+    }
+  }
+}

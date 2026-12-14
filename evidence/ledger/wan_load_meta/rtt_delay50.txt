@@ -1,0 +1,1 @@
+measured RTT manufacturer->bootnode: rtt min/avg/max/mdev = 93.387/99.440/105.546/3.565 ms

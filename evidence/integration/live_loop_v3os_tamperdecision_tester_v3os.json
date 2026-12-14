@@ -1,0 +1,113 @@
+{
+  "generated_utc": "2026-12-09T13:44:04.809056+00:00",
+  "script": "live_loop_v3os.py",
+  "backend": "tester",
+  "artifact": "contracts_artifact_v3os.json",
+  "argv": [
+    "--backend",
+    "tester",
+    "--all-verify",
+    "--exclude-operator",
+    "--tamper-decision",
+    "--tamper",
+    "4",
+    "--label",
+    "tamperdecision_tester_v3os",
+    "--sample",
+    "${IBS_SAMPLE}"
+  ],
+  "n_components": 40,
+  "contract": "GovernanceEngineV3 (one disposition per component)",
+  "rules": "stage_c_disposition_v3.py",
+  "threshold": 0.55,
+  "dead_band": 0.005,
+  "input_hash": "sha256(image bytes || json(box, sort_keys, separators=(',',':')))",
+  "substituted_registrations": 6,
+  "tampered_components": [
+    "LIVE1796823626-29",
+    "LIVE1796823626-30",
+    "LIVE1796823626-32",
+    "LIVE1796823626-35"
+  ],
+  "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+  },
+  "counts": {
+    "accepted_onchain": 36,
+    "refused_onchain": 4,
+    "revert_reasons": {
+      "execution reverted: V3: insufficient signatures": 4
+    },
+    "decisions_accepted": {
+      "DISPOSE": 13,
+      "MANUAL_REVIEW": 9,
+      "REUSE": 13,
+      "RECYCLE": 1
+    },
+    "routes": {
+      "committed": 31,
+      "mismatch": 7,
+      "dead_band": 1,
+      "missed": 1
+    },
+    "sent_to_review": {
+      "mismatch": 7,
+      "dead_band": 1,
+      "missed": 1,
+      "disagreement": 4
+    },
+    "dead_band": 1,
+    "verifier_refusals": {
+      "mismatch:decision": 12
+    },
+    "components_with_any_verifier_refusal": 4,
+    "onchain_matches_offchain": 36,
+    "alt_box_exists_all_components": 25,
+    "alt_box_exists_honest_not_committed": 3,
+    "honest_not_committed": 9
+  },
+  "honest": {
+    "n": 36,
+    "verifier_agreed": 1.0,
+    "written": 1.0,
+    "onchain_matches_offchain": 1.0,
+    "hotspot_written": 1.0,
+    "routes": {
+      "committed": 0.75,
+      "low_conf": 0.0,
+      "mismatch": 0.1944,
+      "missed": 0.0278,
+      "dead_band": 0.0278
+    },
+    "committed_wrong_material": 0.0,
+    "substituted_caught": 1.0
+  },
+  "tampered": {
+    "type": "decision",
+    "n_targeted": 4,
+    "n_mounted": 4,
+    "n_not_mountable": 0,
+    "n_refused_by_at_least_one_verifier": 4,
+    "n_refused_by_all_verifiers": 4,
+    "n_submitted": 4,
+    "n_accepted_onchain": 0,
+    "n_accepted_with_changed_outcome": 0,
+    "verifier_refused": 1.0,
+    "rejected_by_contract": 1.0
+  },
+  "latency_ms": {
+    "inference_cpu_median": 534.8,
+    "end_to_end_median": 5074.9,
+    "end_to_end_p95": 6294.2
+  },
+  "mode": "all three signers recompute; operator only relays",
+  "exclude_operator": true,
+  "tamper_match": false,
+  "tamper_decision": true,
+  "tamper_box": false,
+  "n_signers": 3,
+  "absent_signer": null,
+  "disposition_model_hash": "stage_c",
+  "tampered_committed_wrong_material": 0
+}

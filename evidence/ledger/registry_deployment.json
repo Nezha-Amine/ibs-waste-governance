@@ -1,0 +1,228 @@
+{
+  "contract_name": "ComponentRegistry",
+  "contract_address": "0xf4c170b95df270b9073Ee498154723A43690A953",
+  "chain_id": 1337,
+  "deployer": "0x5a6e2cBf3BA5C85512774aFABD2c44d0B8C72f01",
+  "deployed_via_rpc": "http://127.0.0.1:8545",
+  "transaction_hash": "fcb5e8b1dba9e6c34b6b582d2c48f3a76deab595ef3d9bac513473d278b98001",
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "string",
+          "name": "componentId",
+          "type": "string"
+        },
+        {
+          "indexed": false,
+          "internalType": "string",
+          "name": "factorySource",
+          "type": "string"
+        },
+        {
+          "indexed": false,
+          "internalType": "string",
+          "name": "componentType",
+          "type": "string"
+        },
+        {
+          "indexed": false,
+          "internalType": "address",
+          "name": "custodyHolder",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "registeredAt",
+          "type": "uint256"
+        }
+      ],
+      "name": "ComponentRegistered",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "string",
+          "name": "componentId",
+          "type": "string"
+        },
+        {
+          "indexed": false,
+          "internalType": "string",
+          "name": "newStatus",
+          "type": "string"
+        },
+        {
+          "indexed": false,
+          "internalType": "address",
+          "name": "newCustodyHolder",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "updatedAt",
+          "type": "uint256"
+        }
+      ],
+      "name": "StatusUpdated",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "componentId",
+          "type": "string"
+        }
+      ],
+      "name": "getComponent",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "string",
+              "name": "componentId",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "factorySource",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "materialSpec",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "componentType",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "plannedInstallSlot",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "shipmentStatus",
+              "type": "string"
+            },
+            {
+              "internalType": "address",
+              "name": "custodyHolder",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "registeredAt",
+              "type": "uint256"
+            },
+            {
+              "internalType": "bool",
+              "name": "exists",
+              "type": "bool"
+            }
+          ],
+          "internalType": "struct ComponentRegistry.Component",
+          "name": "",
+          "type": "tuple"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "componentId",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "factorySource",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "materialSpec",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "componentType",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "plannedInstallSlot",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "shipmentStatus",
+          "type": "string"
+        },
+        {
+          "internalType": "address",
+          "name": "custodyHolder",
+          "type": "address"
+        }
+      ],
+      "name": "registerComponent",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "componentId",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "newStatus",
+          "type": "string"
+        },
+        {
+          "internalType": "address",
+          "name": "newCustodyHolder",
+          "type": "address"
+        }
+      ],
+      "name": "updateStatus",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ]
+}

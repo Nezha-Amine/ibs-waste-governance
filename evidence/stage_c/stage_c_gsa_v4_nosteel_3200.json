@@ -1,0 +1,168 @@
+{
+ "problem": {
+  "num_vars": 7,
+  "names": [
+   "condition_mean",
+   "condition_concentration",
+   "p_favourable_provenance",
+   "REUSE_CONDITION_MIN",
+   "PROVENANCE_REUSE_MIN",
+   "RECYCLE_RECOVERY_MIN",
+   "DISPOSE_CONDITION_MAX"
+  ],
+  "bounds": [
+   [
+    0.55,
+    0.85
+   ],
+   [
+    4.0,
+    12.0
+   ],
+   [
+    0.4,
+    0.9
+   ],
+   [
+    0.48,
+    0.68
+   ],
+   [
+    0.3,
+    0.5
+   ],
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.22,
+    0.42
+   ]
+  ],
+  "sample_scaled": true
+ },
+ "n_model_runs": 2304,
+ "components_per_run": 3200,
+ "outputs": {
+  "reuse_pct": {
+   "range_over_samples": [
+    16.5,
+    67.0
+   ],
+   "p5_p95": [
+    26.3,
+    62.1
+   ],
+   "mean": 46.9,
+   "S1": {
+    "condition_mean": 0.71,
+    "condition_concentration": 0.007,
+    "p_favourable_provenance": 0.049,
+    "REUSE_CONDITION_MIN": 0.213,
+    "PROVENANCE_REUSE_MIN": 0.0,
+    "RECYCLE_RECOVERY_MIN": 0.0,
+    "DISPOSE_CONDITION_MAX": 0.0
+   },
+   "ST": {
+    "condition_mean": 0.747,
+    "condition_concentration": 0.014,
+    "p_favourable_provenance": 0.04,
+    "REUSE_CONDITION_MIN": 0.249,
+    "PROVENANCE_REUSE_MIN": 0.0,
+    "RECYCLE_RECOVERY_MIN": 0.0,
+    "DISPOSE_CONDITION_MAX": 0.0
+   },
+   "ST_conf": {
+    "condition_mean": 0.125,
+    "condition_concentration": 0.003,
+    "p_favourable_provenance": 0.007,
+    "REUSE_CONDITION_MIN": 0.05,
+    "PROVENANCE_REUSE_MIN": 0.0,
+    "RECYCLE_RECOVERY_MIN": 0.0,
+    "DISPOSE_CONDITION_MAX": 0.0
+   }
+  },
+  "recycle_pct": {
+   "range_over_samples": [
+    1.5,
+    30.4
+   ],
+   "p5_p95": [
+    4.2,
+    24.1
+   ],
+   "mean": 12.4,
+   "S1": {
+    "condition_mean": 0.653,
+    "condition_concentration": -0.0,
+    "p_favourable_provenance": 0.057,
+    "REUSE_CONDITION_MIN": 0.197,
+    "PROVENANCE_REUSE_MIN": -0.0,
+    "RECYCLE_RECOVERY_MIN": 0.056,
+    "DISPOSE_CONDITION_MAX": 0.0
+   },
+   "ST": {
+    "condition_mean": 0.7,
+    "condition_concentration": 0.016,
+    "p_favourable_provenance": 0.041,
+    "REUSE_CONDITION_MIN": 0.239,
+    "PROVENANCE_REUSE_MIN": 0.0,
+    "RECYCLE_RECOVERY_MIN": 0.065,
+    "DISPOSE_CONDITION_MAX": 0.0
+   },
+   "ST_conf": {
+    "condition_mean": 0.12,
+    "condition_concentration": 0.003,
+    "p_favourable_provenance": 0.007,
+    "REUSE_CONDITION_MIN": 0.051,
+    "PROVENANCE_REUSE_MIN": 0.0,
+    "RECYCLE_RECOVERY_MIN": 0.018,
+    "DISPOSE_CONDITION_MAX": 0.0
+   }
+  },
+  "dispose_pct": {
+   "range_over_samples": [
+    31.2,
+    60.8
+   ],
+   "p5_p95": [
+    33.4,
+    51.2
+   ],
+   "mean": 40.7,
+   "S1": {
+    "condition_mean": 0.666,
+    "condition_concentration": 0.017,
+    "p_favourable_provenance": 0.037,
+    "REUSE_CONDITION_MIN": 0.198,
+    "PROVENANCE_REUSE_MIN": 0.0,
+    "RECYCLE_RECOVERY_MIN": 0.055,
+    "DISPOSE_CONDITION_MAX": 0.0
+   },
+   "ST": {
+    "condition_mean": 0.711,
+    "condition_concentration": 0.017,
+    "p_favourable_provenance": 0.041,
+    "REUSE_CONDITION_MIN": 0.231,
+    "PROVENANCE_REUSE_MIN": 0.0,
+    "RECYCLE_RECOVERY_MIN": 0.082,
+    "DISPOSE_CONDITION_MAX": 0.0
+   },
+   "ST_conf": {
+    "condition_mean": 0.129,
+    "condition_concentration": 0.004,
+    "p_favourable_provenance": 0.009,
+    "REUSE_CONDITION_MIN": 0.047,
+    "PROVENANCE_REUSE_MIN": 0.0,
+    "RECYCLE_RECOVERY_MIN": 0.019,
+    "DISPOSE_CONDITION_MAX": 0.0
+   }
+  }
+ },
+ "at_tuned_defaults": {
+  "reuse_pct": 53.7,
+  "recycle_pct": 9.8,
+  "dispose_pct": 36.6
+ }
+}

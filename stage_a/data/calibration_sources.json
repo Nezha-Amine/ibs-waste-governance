@@ -1,0 +1,140 @@
+{
+  "description": "Real data sources used to calibrate the semi-synthetic IBS waste dataset. Every parameter traces back to a published government report or peer-reviewed paper.",
+  "generated_date": "2026-04-25 23:07",
+  "methodology": "Semi-synthetic dataset: component-level records generated using probability distributions calibrated to published waste generation rates from peer-reviewed literature and government data.",
+  "epa_us_data": {
+    "source": "US EPA Advancing Sustainable Materials Management 2018 Fact Sheet",
+    "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/construction-and-demolition-debris-material",
+    "year": 2018,
+    "total_generation_ktons": 600330,
+    "materials": {
+      "concrete": {
+        "generated": 380780,
+        "next_use": 278810,
+        "landfill": 101970
+      },
+      "asphalt_concrete": {
+        "generated": 78270,
+        "next_use": 72870,
+        "landfill": 5400
+      },
+      "wood": {
+        "generated": 75430,
+        "next_use": 31440,
+        "landfill": 43990
+      },
+      "asphalt_shingles": {
+        "generated": 14400,
+        "next_use": 2790,
+        "landfill": 11610
+      },
+      "drywall_plaster": {
+        "generated": 16690,
+        "next_use": 3680,
+        "landfill": 13010
+      },
+      "brick_clay_tile": {
+        "generated": 12260,
+        "next_use": 6430,
+        "landfill": 5830
+      },
+      "steel": {
+        "generated": 6350,
+        "next_use": 5590,
+        "landfill": 760
+      }
+    },
+    "destinations": {
+      "manufactured_products_ktons": 131590,
+      "aggregate_ktons": 313070,
+      "soil_amendment_ktons": 1890,
+      "compost_mulch_ktons": 2460,
+      "fuel_ktons": 7540,
+      "landfill_ktons": 143780
+    }
+  },
+  "ireland_epa_data": {
+    "source": "Ireland EPA Construction and Demolition Waste Statistics",
+    "url": "https://www.epa.ie/our-services/monitoring--assessment/waste/national-waste-statistics/construction--demolition/",
+    "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "total_tonnes_by_year": {
+      "2019": 8200000,
+      "2020": 8500000,
+      "2021": 9100000,
+      "2022": 8800000,
+      "2023": 8600000
+    },
+    "recovery_rate_pct": 95
+  },
+  "published_ibs_rates": {
+    "lachimpadi_2012": {
+      "source": "Lachimpadi et al. 2012, Resources Conservation and Recycling",
+      "location": "Malaysia",
+      "construction_methods": {
+        "conventional": {
+          "wgr_tons_per_m2": 0.048,
+          "cwue_pct": 29.6,
+          "disposal_pct": 70.4,
+          "reuse_pct": 25.4
+        },
+        "mixed_system": {
+          "wgr_tons_per_m2": 0.03,
+          "cwue_pct": 65.3,
+          "disposal_pct": 34.7,
+          "reuse_pct": 32.0
+        },
+        "ibs": {
+          "wgr_tons_per_m2": 0.016,
+          "cwue_pct": 94.1,
+          "disposal_pct": 5.9,
+          "reuse_pct": 87.9
+        }
+      },
+      "waste_composition_ibs": {
+        "concrete_aggregate": 0.3,
+        "soil_sand": 0.2,
+        "timber_plywood": 0.02,
+        "metal": 0.05,
+        "packaging": 0.15,
+        "tiles_ceramics": 0.08,
+        "mixed_other": 0.2
+      }
+    },
+    "jaillon_2009": {
+      "source": "Jaillon et al. 2009, Waste Management",
+      "location": "Hong Kong",
+      "waste_reduction_with_prefab_pct": 52,
+      "formwork_waste_reduction_pct": 84.7
+    },
+    "lu_2021": {
+      "source": "Lu et al. 2021, Resources Conservation and Recycling",
+      "location": "Hong Kong",
+      "n_projects": 114,
+      "avg_wgr_conventional_tons_per_m2": 0.91,
+      "avg_wgr_prefab_tons_per_m2": 0.77,
+      "waste_reduction_pct": 15.38
+    },
+    "asce_2024": {
+      "source": "ASCE Journal of Management in Engineering 2024",
+      "n_cases": 59,
+      "modular_waste_reduction_pct": 78.8
+    },
+    "bsen15978": {
+      "source": "BSEN 15978:2011",
+      "offsite_waste_factor": 0.01
+    }
+  },
+  "key_parameters": {
+    "ibs_wgr_range": "0.010-0.025 t/m2 (mode 0.016, Lachimpadi 2012)",
+    "ibs_cwue": "94.1% (Lachimpadi 2012)",
+    "ibs_disposal": "5.9% (Lachimpadi 2012)",
+    "ibs_reuse": "87.9% (Lachimpadi 2012)",
+    "offsite_factor": "0.01 (BSEN 15978:2011)"
+  }
+}

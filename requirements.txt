@@ -1,0 +1,6 @@
+# Versions recorded for the reported results, split by environment:
+#   requirements-ledger.txt  chain side (web3, eth-tester, ...)
+#   requirements-ml.txt      Stage A, Stage B and Stage C (scikit-learn, xgboost, shap, ultralytics, torch, ...)
+# The live runs (scripts/live_loop*.py) need both.
+-r requirements-ledger.txt
+-r requirements-ml.txt

@@ -1,0 +1,13 @@
+Metric,Random Forest (M1),XGBoost (M2)
+Train Accuracy,91.76%,84.51%
+Test Accuracy,75.29%,77.65%
+Overfit Gap,16.47 pp,6.86 pp
+Precision,0.7987,0.8435
+Recall,0.8038,0.7848
+F1 Score,0.8013,0.8131
+ROC-AUC,0.8371,0.8536
+Brier Score,0.1571,0.1545
+CV Accuracy (mean),76.16%,77.65%
+CV Accuracy (std),+/-0.76%,+/-1.89%
+CV ROC-AUC (mean),0.8342,0.8542
+CV ROC-AUC (std),+/-0.0169,+/-0.0144

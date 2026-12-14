@@ -1,0 +1,183 @@
+# =============================================================================
+# docker-compose.yml - 4-node IBS permissioned Besu network (QBFT consensus)
+# =============================================================================
+#
+# NODES (IBS consortium stakeholders):
+#   bootnode - P2P discovery entry point; also a QBFT validator
+#   manufacturer - Battery/equipment manufacturer stakeholder (RPC exposed)
+#   recycler - Recycler stakeholder
+#   regulator - Regulatory authority stakeholder (RPC exposed)
+#
+# CHAIN ID: 1337 (see qbftConfigFile.json and network/README.md)
+#
+# BEFORE FIRST START:
+#   Run ./generate_network.sh to create genesis.json, node keys, and .env
+#
+# NETWORKING:
+#   Besu enode URLs require IP addresses (not Docker DNS names). Each node gets
+#   a fixed IP on the internal bridge network so bootnodes= works reliably.
+#
+# =============================================================================
+
+name: ibs-besu-qbft
+
+services:
+  # ---------------------------------------------------------------------------
+  # bootnode - first node on the network; others use its enode URL to discover peers
+  # ---------------------------------------------------------------------------
+  bootnode:
+    image: hyperledger/besu:${BESU_VERSION}
+    container_name: ibs-bootnode
+    restart: unless-stopped
+    volumes:
+ - ./genesis.json:/config/genesis.json:ro
+ - ./nodes/bootnode/key:/keys/key:ro
+ - ./nodes/bootnode/data:/var/lib/besu
+    command:
+ - --data-path=/var/lib/besu
+ - --genesis-file=/config/genesis.json
+ - --node-private-key-file=/keys/key
+      # P2P - advertise the static Docker IP so other nodes can dial this enode
+ - --p2p-enabled=true
+ - --p2p-port=30303
+ - --p2p-host=${BOOTNODE_IP}
+ - --nat-method=NONE
+      # JSON-RPC (also exposed on host port 8546 for debugging/consensus checks)
+ - --rpc-http-enabled=true
+ - --rpc-http-host=0.0.0.0
+ - --rpc-http-port=8545
+ - --rpc-http-api=ETH,NET,QBFT,WEB3
+ - --host-allowlist=*
+ - --rpc-http-cors-origins=*
+ - --min-gas-price=0
+      # Sequenced pool (FIFO) is required for free-gas private chains; the default
+      # layered pool may never select gasPrice=0 transactions for block inclusion.
+ - --tx-pool=sequenced
+    ports:
+ - "8546:8545"
+ - "30303:30303/tcp"
+ - "30303:30303/udp"
+    networks:
+      besu-net:
+        ipv4_address: ${BOOTNODE_IP}
+
+  # ---------------------------------------------------------------------------
+  # manufacturer - exposes JSON-RPC on host port 8545 for transaction submission
+  # ---------------------------------------------------------------------------
+  manufacturer:
+    image: hyperledger/besu:${BESU_VERSION}
+    container_name: ibs-manufacturer
+    restart: unless-stopped
+    depends_on:
+ - bootnode
+    volumes:
+ - ./genesis.json:/config/genesis.json:ro
+ - ./nodes/manufacturer/key:/keys/key:ro
+ - ./nodes/manufacturer/data:/var/lib/besu
+    command:
+ - --data-path=/var/lib/besu
+ - --genesis-file=/config/genesis.json
+ - --node-private-key-file=/keys/key
+ - --bootnodes=${BOOTNODE_ENODE}
+ - --p2p-enabled=true
+ - --p2p-port=30304
+ - --p2p-host=172.28.0.3
+ - --nat-method=NONE
+ - --rpc-http-enabled=true
+ - --rpc-http-host=0.0.0.0
+ - --rpc-http-port=8545
+ - --rpc-http-api=ETH,NET,QBFT,WEB3
+ - --host-allowlist=*
+ - --rpc-http-cors-origins=*
+ - --min-gas-price=0
+ - --tx-pool=sequenced
+    ports:
+ - "8545:8545"
+ - "30304:30304/tcp"
+ - "30304:30304/udp"
+    networks:
+      besu-net:
+        ipv4_address: 172.28.0.3
+
+  # ---------------------------------------------------------------------------
+  # recycler - consortium member (RPC on host port 8548 for checks)
+  # ---------------------------------------------------------------------------
+  recycler:
+    image: hyperledger/besu:${BESU_VERSION}
+    container_name: ibs-recycler
+    restart: unless-stopped
+    depends_on:
+ - bootnode
+    volumes:
+ - ./genesis.json:/config/genesis.json:ro
+ - ./nodes/recycler/key:/keys/key:ro
+ - ./nodes/recycler/data:/var/lib/besu
+    command:
+ - --data-path=/var/lib/besu
+ - --genesis-file=/config/genesis.json
+ - --node-private-key-file=/keys/key
+ - --bootnodes=${BOOTNODE_ENODE}
+ - --p2p-enabled=true
+ - --p2p-port=30305
+ - --p2p-host=172.28.0.4
+ - --nat-method=NONE
+ - --rpc-http-enabled=true
+ - --rpc-http-host=0.0.0.0
+ - --rpc-http-port=8545
+ - --rpc-http-api=ETH,NET,QBFT,WEB3
+ - --host-allowlist=*
+ - --rpc-http-cors-origins=*
+ - --min-gas-price=0
+ - --tx-pool=sequenced
+    ports:
+ - "8548:8545"
+ - "30305:30305/tcp"
+ - "30305:30305/udp"
+    networks:
+      besu-net:
+        ipv4_address: 172.28.0.4
+
+  # ---------------------------------------------------------------------------
+  # regulator - exposes JSON-RPC on host port 8547 for read/query from another actor
+  # ---------------------------------------------------------------------------
+  regulator:
+    image: hyperledger/besu:${BESU_VERSION}
+    container_name: ibs-regulator
+    restart: unless-stopped
+    depends_on:
+ - bootnode
+    volumes:
+ - ./genesis.json:/config/genesis.json:ro
+ - ./nodes/regulator/key:/keys/key:ro
+ - ./nodes/regulator/data:/var/lib/besu
+    command:
+ - --data-path=/var/lib/besu
+ - --genesis-file=/config/genesis.json
+ - --node-private-key-file=/keys/key
+ - --bootnodes=${BOOTNODE_ENODE}
+ - --p2p-enabled=true
+ - --p2p-port=30306
+ - --p2p-host=172.28.0.5
+ - --nat-method=NONE
+ - --rpc-http-enabled=true
+ - --rpc-http-host=0.0.0.0
+ - --rpc-http-port=8545
+ - --rpc-http-api=ETH,NET,QBFT,WEB3
+ - --host-allowlist=*
+ - --rpc-http-cors-origins=*
+ - --min-gas-price=0
+ - --tx-pool=sequenced
+    ports:
+ - "8547:8545"
+ - "30306:30306/tcp"
+ - "30306:30306/udp"
+    networks:
+      besu-net:
+        ipv4_address: 172.28.0.5
+
+networks:
+  besu-net:
+    driver: bridge
+    ipam:
+      config:
+ - subnet: 172.28.0.0/16

@@ -1,0 +1,9 @@
+{
+  "leakage": {
+    "random_split": 0.5291,
+    "block_split": 0.3354
+  },
+  "n_images": 1630,
+  "n_test_block": 650,
+  "n_test_random": 652
+}

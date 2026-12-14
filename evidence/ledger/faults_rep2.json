@@ -1,0 +1,157 @@
+{
+  "generated_utc": "2026-12-04T02:34:05.707928+00:00",
+  "chain_id": 1337,
+  "senders": 40,
+  "per_sender": 10,
+  "throughput": {
+    "n_tx": 400,
+    "all_success": true,
+    "wall_s": 32.74,
+    "tx_per_s": 12.22,
+    "blocks_used": 13,
+    "block_span": 14,
+    "mean_tx_per_block": 30.8,
+    "max_tx_in_one_block": 70,
+    "gas_per_tx_mean": 236085.8,
+    "max_gas_in_one_block": 16525934
+  },
+  "crash_faults": {
+    "all_4_up": {
+      "blocks_in_window": 14,
+      "window_s": 30,
+      "writes": {
+        "n": 15,
+        "mean_ms": 1988.75,
+        "sd_ms": 311.64,
+        "median_ms": 2030.97,
+        "p95_ms": 2218.17,
+        "min_ms": 1165.83,
+        "max_ms": 2586.83,
+        "confirmed": 15,
+        "not_confirmed_within_s": null
+      }
+    },
+    "3_of_4_up": {
+      "blocks_in_window": 9,
+      "window_s": 30,
+      "writes": {
+        "n": 15,
+        "mean_ms": 3380.13,
+        "sd_ms": 1935.54,
+        "median_ms": 2154.43,
+        "p95_ms": 6061.29,
+        "min_ms": 1897.28,
+        "max_ms": 6150.06,
+        "confirmed": 15,
+        "not_confirmed_within_s": null
+      }
+    },
+    "2_of_4_up": {
+      "blocks_in_window": 0,
+      "window_s": 45,
+      "height_before": 485312,
+      "write_confirmed": false
+    },
+    "recovery": {
+      "seconds_until_blocks_resume_after_restart": 151.7,
+      "trace": [
+        {
+          "t_s": 0,
+          "ibs-bootnode": 485312,
+          "ibs-manufacturer": 485312,
+          "ibs-recycler": null,
+          "ibs-regulator": null
+        },
+        {
+          "t_s": 15,
+          "ibs-bootnode": 485312,
+          "ibs-manufacturer": 485312,
+          "ibs-recycler": 485284,
+          "ibs-regulator": 485312
+        },
+        {
+          "t_s": 30,
+          "ibs-bootnode": 485312,
+          "ibs-manufacturer": 485312,
+          "ibs-recycler": 485312,
+          "ibs-regulator": 485312
+        },
+        {
+          "t_s": 45,
+          "ibs-bootnode": 485312,
+          "ibs-manufacturer": 485312,
+          "ibs-recycler": 485312,
+          "ibs-regulator": 485312
+        },
+        {
+          "t_s": 60,
+          "ibs-bootnode": 485312,
+          "ibs-manufacturer": 485312,
+          "ibs-recycler": 485312,
+          "ibs-regulator": 485312
+        },
+        {
+          "t_s": 75,
+          "ibs-bootnode": 485312,
+          "ibs-manufacturer": 485312,
+          "ibs-recycler": 485312,
+          "ibs-regulator": 485312
+        },
+        {
+          "t_s": 90,
+          "ibs-bootnode": 485312,
+          "ibs-manufacturer": 485312,
+          "ibs-recycler": 485312,
+          "ibs-regulator": 485312
+        },
+        {
+          "t_s": 105,
+          "ibs-bootnode": 485312,
+          "ibs-manufacturer": 485312,
+          "ibs-recycler": 485312,
+          "ibs-regulator": 485312
+        },
+        {
+          "t_s": 120,
+          "ibs-bootnode": 485312,
+          "ibs-manufacturer": 485312,
+          "ibs-recycler": 485312,
+          "ibs-regulator": 485312
+        },
+        {
+          "t_s": 135,
+          "ibs-bootnode": 485312,
+          "ibs-manufacturer": 485312,
+          "ibs-recycler": 485312,
+          "ibs-regulator": 485312
+        }
+      ],
+      "stalled_write_mined_after_recovery": true,
+      "heights": {
+        "ibs-bootnode": 485314,
+        "ibs-manufacturer": 485314,
+        "ibs-recycler": 485314,
+        "ibs-regulator": 485314
+      },
+      "common_height_checked": 485312,
+      "hashes": {
+        "ibs-bootnode": "0xaaa1c6557f0ed91bedda7cfe1bb82a9a5a0ce6304478de3c2ca89fe3d7c49634",
+        "ibs-manufacturer": "0xaaa1c6557f0ed91bedda7cfe1bb82a9a5a0ce6304478de3c2ca89fe3d7c49634",
+        "ibs-recycler": "0xaaa1c6557f0ed91bedda7cfe1bb82a9a5a0ce6304478de3c2ca89fe3d7c49634",
+        "ibs-regulator": "0xaaa1c6557f0ed91bedda7cfe1bb82a9a5a0ce6304478de3c2ca89fe3d7c49634"
+      },
+      "all_nodes_same_hash": true,
+      "writes_after_recovery": {
+        "n": 10,
+        "mean_ms": 2012.27,
+        "sd_ms": 284.08,
+        "median_ms": 2040.93,
+        "p95_ms": 2241.36,
+        "min_ms": 1297.39,
+        "max_ms": 2375.36,
+        "confirmed": 10,
+        "not_confirmed_within_s": null
+      }
+    }
+  }
+}

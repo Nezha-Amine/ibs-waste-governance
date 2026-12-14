@@ -1,0 +1,21 @@
+{
+  "generated_utc": "2026-12-04T01:45:12.020890+00:00",
+  "label": "delay200",
+  "senders": 40,
+  "per_sender": 10,
+  "n_tx": 400,
+  "all_success": true,
+  "wall_s": 194.78,
+  "tx_per_s": 2.05,
+  "confirm_ms": {
+    "median": 33697.8,
+    "p95": 35056.3,
+    "max": 35285.4
+  },
+  "blocks_used": 46,
+  "block_span": 86,
+  "mean_block_interval_s": 2.0,
+  "mean_tx_per_block": 8.7,
+  "max_tx_in_one_block": 12,
+  "cross_node_hash_agreement": "30 of 30"
+}

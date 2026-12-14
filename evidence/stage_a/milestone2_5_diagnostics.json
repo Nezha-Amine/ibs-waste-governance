@@ -1,0 +1,181 @@
+{
+  "leakage_audit_flags": [
+    "supplier_quality_score"
+  ],
+  "label_shuffle": {
+    "majority_baseline_acc": 0.6196,
+    "shuffled_acc": 0.5529,
+    "shuffled_auc": 0.5316,
+    "verdict": "PASS"
+  },
+  "groupkfold": {
+    "stratified": {
+      "mean": 0.8542,
+      "std": 0.0144
+    },
+    "group_project_id": {
+      "mean": 0.8624,
+      "std": 0.0189,
+      "drop_vs_stratified": -0.0082,
+      "n_groups": 25
+    },
+    "group_supplier_id": {
+      "mean": 0.8452,
+      "std": 0.0165,
+      "drop_vs_stratified": 0.0091,
+      "n_groups": 8
+    },
+    "group_material": {
+      "mean": 0.5616,
+      "std": 0.1189,
+      "drop_vs_stratified": 0.2926,
+      "n_groups": 7
+    },
+    "group_component_type": {
+      "mean": 0.6461,
+      "std": 0.1975,
+      "drop_vs_stratified": 0.2082,
+      "n_groups": 12
+    },
+    "group_batch_size": {
+      "mean": 0.8574,
+      "std": 0.0167,
+      "drop_vs_stratified": -0.0031,
+      "n_groups": 46
+    }
+  },
+  "encoding_comparison": {
+    "label": {
+      "RF": {
+        "acc": 0.7529,
+        "f1": 0.8013,
+        "auc": 0.8371
+      },
+      "XGBoost": {
+        "acc": 0.7765,
+        "f1": 0.8131,
+        "auc": 0.8536
+      }
+    },
+    "onehot": {
+      "RF": {
+        "acc": 0.7765,
+        "f1": 0.8179,
+        "auc": 0.8443
+      },
+      "XGBoost": {
+        "acc": 0.7569,
+        "f1": 0.7961,
+        "auc": 0.8533
+      }
+    }
+  },
+  "encoding_effect_on_xgb": {
+    "auc_abs_delta": 0.0003,
+    "acc_abs_delta": 0.0196
+  },
+  "ablations": {
+    "full": {
+      "n_features": 16,
+      "acc": 0.7765,
+      "f1": 0.8131,
+      "auc": 0.8536
+    },
+    "drop_material": {
+      "n_features": 15,
+      "acc": 0.7647,
+      "f1": 0.8026,
+      "auc": 0.8544
+    },
+    "drop_component_type": {
+      "n_features": 15,
+      "acc": 0.749,
+      "f1": 0.7908,
+      "auc": 0.831
+    },
+    "drop_both": {
+      "n_features": 14,
+      "acc": 0.749,
+      "f1": 0.7908,
+      "auc": 0.8389
+    },
+    "logistics_only": {
+      "n_features": 5,
+      "acc": 0.7412,
+      "f1": 0.7755,
+      "auc": 0.8347
+    },
+    "procurement_only": {
+      "n_features": 6,
+      "acc": 0.7569,
+      "f1": 0.7987,
+      "auc": 0.8393
+    }
+  },
+  "bootstrap_ci_xgb_label": {
+    "acc_ci": [
+      0.7255,
+      0.8235
+    ],
+    "f1_ci": [
+      0.7632,
+      0.8571
+    ],
+    "auc_ci": [
+      0.8059,
+      0.8982
+    ]
+  },
+  "rf_vs_xgb": {
+    "mcnemar": {
+      "n01": 12,
+      "n10": 18,
+      "p_value": 0.3616
+    },
+    "auc_diff_mean": 0.0162,
+    "auc_diff_ci": [
+      -0.0002,
+      0.0334
+    ],
+    "difference_statistically_clear": false
+  },
+  "calibration": {
+    "ece": 0.0867
+  },
+  "shap_stability": {
+    "fold_top5": [
+      [
+        "component_type",
+        "material",
+        "delivery_distance_km",
+        "supplier_quality_score",
+        "component_weight_kg"
+      ],
+      [
+        "material",
+        "component_type",
+        "delivery_distance_km",
+        "supplier_quality_score",
+        "component_weight_kg"
+      ],
+      [
+        "material",
+        "component_type",
+        "supplier_quality_score",
+        "batch_size",
+        "delivery_distance_km"
+      ]
+    ],
+    "m2_top2_appearance": {
+      "material": 3,
+      "component_type": 3
+    }
+  },
+  "RECOMMENDATION": "KEEP \u2014 Milestone 2 results are robust",
+  "flags": [],
+  "extrapolation_limitation": {
+    "group_material_auc": 0.5616,
+    "group_component_type_auc": 0.6461,
+    "paper_statement": "The model generalizes across projects and suppliers (GroupKFold ROC-AUC remains close to the stratified baseline), but extrapolation to entirely unseen material or component-type categories is limited (GroupKFold ROC-AUC drops to ~0.57-0.64 when whole categories are held out). Performance is reliable when material and component types present at inference were represented during training."
+  }
+}

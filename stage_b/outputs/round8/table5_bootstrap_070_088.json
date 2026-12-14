@@ -1,0 +1,90 @@
+{
+ "source": "stage_b/outputs/round8/objects_test.csv, preds_test.csv (seed-1 model)",
+ "method": "same bootstrap as the round 8 notebook: 1,000 resamples of test images, numpy default_rng(0), percentile 95% interval, run separately for each threshold",
+ "results": {
+  "0.55": {
+   "test": {
+    "coverage": 0.8285,
+    "accuracy": 0.921,
+    "record_precision": 0.8934
+   },
+   "test_bootstrap_95ci": {
+    "coverage": [
+     0.7888,
+     0.8687
+    ],
+    "accuracy": [
+     0.8915,
+     0.9486
+    ],
+    "record_precision": [
+     0.8561,
+     0.928
+    ]
+   }
+  },
+  "0.86": {
+   "test": {
+    "coverage": 0.727,
+    "accuracy": 0.9599,
+    "record_precision": 0.9566
+   },
+   "test_bootstrap_95ci": {
+    "coverage": [
+     0.6715,
+     0.7833
+    ],
+    "accuracy": [
+     0.9431,
+     0.974
+    ],
+    "record_precision": [
+     0.9394,
+     0.9716
+    ]
+   }
+  },
+  "0.7": {
+   "test": {
+    "coverage": 0.7934,
+    "accuracy": 0.9406,
+    "record_precision": 0.926
+   },
+   "test_bootstrap_95ci": {
+    "coverage": [
+     0.745,
+     0.8408
+    ],
+    "accuracy": [
+     0.9182,
+     0.9608
+    ],
+    "record_precision": [
+     0.8983,
+     0.9512
+    ]
+   }
+  },
+  "0.88": {
+   "test": {
+    "coverage": 0.7053,
+    "accuracy": 0.9666,
+    "record_precision": 0.964
+   },
+   "test_bootstrap_95ci": {
+    "coverage": [
+     0.6477,
+     0.7642
+    ],
+    "accuracy": [
+     0.9511,
+     0.9794
+    ],
+    "record_precision": [
+     0.9484,
+     0.9772
+    ]
+   }
+  }
+ }
+}

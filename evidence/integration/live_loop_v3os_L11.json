@@ -1,0 +1,107 @@
+{
+  "generated_utc": "2026-12-14T08:59:33.979452+00:00",
+  "script": "live_loop_v3os.py",
+  "backend": "besu",
+  "artifact": "contracts_artifact_v3os.json",
+  "argv": [
+    "--backend",
+    "besu",
+    "--n4",
+    "--all-verify",
+    "--exclude-operator",
+    "--tamper-box",
+    "--tamper",
+    "4",
+    "--label",
+    "L11",
+    "--sample",
+    "${IBS_SAMPLE}"
+  ],
+  "n_components": 40,
+  "contract": "GovernanceEngineV3 (one disposition per component)",
+  "rules": "stage_c_disposition_v3.py",
+  "threshold": 0.55,
+  "dead_band": 0.005,
+  "input_hash": "sha256(image bytes || json(box, sort_keys, separators=(',',':')))",
+  "substituted_registrations": 6,
+  "tampered_components": [
+    "LIVE1797238518-2",
+    "LIVE1797238518-17",
+    "LIVE1797238518-20",
+    "LIVE1797238518-23"
+  ],
+  "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+  },
+  "counts": {
+    "accepted_onchain": 40,
+    "refused_onchain": 0,
+    "revert_reasons": {},
+    "decisions_accepted": {
+      "DISPOSE": 18,
+      "MANUAL_REVIEW": 7,
+      "REUSE": 14,
+      "RECYCLE": 1
+    },
+    "routes": {
+      "committed": 33,
+      "mismatch": 6,
+      "missed": 1
+    },
+    "sent_to_review": {
+      "mismatch": 6,
+      "missed": 1
+    },
+    "dead_band": 0,
+    "verifier_refusals": {},
+    "components_with_any_verifier_refusal": 0,
+    "onchain_matches_offchain": 40,
+    "alt_box_exists_all_components": 25,
+    "alt_box_exists_honest_not_committed": 3,
+    "honest_not_committed": 9
+  },
+  "honest": {
+    "n": 36,
+    "verifier_agreed": 1.0,
+    "written": 1.0,
+    "onchain_matches_offchain": 1.0,
+    "hotspot_written": 1.0,
+    "routes": {
+      "committed": 0.8611,
+      "low_conf": 0.0,
+      "mismatch": 0.1111,
+      "missed": 0.0278,
+      "dead_band": 0.0
+    },
+    "committed_wrong_material": 0.0,
+    "substituted_caught": 1.0
+  },
+  "tampered": {
+    "type": "box",
+    "n_targeted": 4,
+    "n_mounted": 2,
+    "n_not_mountable": 2,
+    "n_refused_by_at_least_one_verifier": 0,
+    "n_refused_by_all_verifiers": 0,
+    "n_submitted": 2,
+    "n_accepted_onchain": 2,
+    "n_accepted_with_changed_outcome": 2,
+    "verifier_refused": 0.0,
+    "rejected_by_contract": 0.0
+  },
+  "latency_ms": {
+    "inference_cpu_median": 143.5,
+    "end_to_end_median": 6189.8,
+    "end_to_end_p95": 6239.7
+  },
+  "mode": "all three signers recompute; operator only relays",
+  "exclude_operator": true,
+  "tamper_match": false,
+  "tamper_decision": false,
+  "tamper_box": true,
+  "n_signers": 4,
+  "absent_signer": null,
+  "disposition_model_hash": "pair(stage_b, stage_c)",
+  "tampered_committed_wrong_material": 2
+}

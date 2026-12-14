@@ -1,0 +1,17 @@
+# Chain side: contracts, benchmarks, fault injection, property tests, throughput,
+# centralized baselines. Local Python 3.13 virtual environment.
+# solc 0.8.20 comes from the npm package solc (node contracts/build/compile_v3.js);
+# py-solc-x can also install solc 0.8.20.
+
+# --- Chain / Solidity ---
+web3==7.6.0
+py-solc-x==2.0.3
+eth-account==0.13.7
+eth-abi==5.2.0
+# In-memory chain (--backend tester). eth-tester installs py-evm only through its
+# py-evm extra, which for 0.12.1b1 requires py-evm >=0.10.0b0,<0.11.0b0.
+# The one-shot reruns used eth-tester 0.12.1b1 with py-evm 0.10.1b2 (one environment)
+# or with py-evm 0.12.1b1 added through PYTHONPATH, outside that range (the others).
+# The pins below are the first combination.
+eth-tester[py-evm]==0.12.1b1
+py-evm==0.10.1b2

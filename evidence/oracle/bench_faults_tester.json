@@ -1,0 +1,388 @@
+{
+  "generated_utc": "2026-11-17T09:38:12.269516+00:00",
+  "backend": "tester",
+  "chain_id": 131277322940537,
+  "compiler": "0.8.20+commit.a1b79de6.Emscripten.clang",
+  "evm_version": "berlin",
+  "n_per_operation": 10,
+  "deployed_size_bytes": {
+    "ComponentRegistry": 4074,
+    "GovernanceEngine": 2925,
+    "ComplianceCertificate": 2882,
+    "GovernanceEngineV2": 7226
+  },
+  "deployment_gas": {
+    "ComponentRegistry": 955664,
+    "GovernanceEngine_V1": 733470,
+    "ComplianceCertificate": 746377,
+    "GovernanceEngineV2": 1684255
+  },
+  "addresses": {
+    "registry": "0xF2E246BB76DF876Cef8b38ae84130F4F55De395b",
+    "v1": "0x2946259E0334f33A064106302415aD3391BeD384",
+    "v2": "0x51a240271AB8AB9f9a21C82d9a85396b704E164d",
+    "cert_v1": "0xDe09E74d4888Bc4e65F589e8c13Bce9F71DdF4c7",
+    "cert_v2": "0xB9816fC57977D5A786E654c7CF76767be63b966e"
+  },
+  "v2_config": {
+    "signers": [
+      "0x0112a931Cda7682F87A48a8aB399c548D4550b3A",
+      "0x36252Ee596d692fC33f9B76383F4500D4930b95E",
+      "0x5c0DDC4Bc88Bf112619fEDE87B15409390D41D06"
+    ],
+    "threshold": 2,
+    "max_age_s": 3600,
+    "model_hash_stage_a": "0x1bf594a87f3a7fc1f42cab84b9ecf9ed42eb49138827cd9cec45cc2baf65dbc1",
+    "stage_a_hash_from_real_file": false,
+    "model_hash_stage_b": "0xa78cf42a2c8f919cee89dcb31c3a89a8f94a6af9567d599d6b563c8adc349e7a",
+    "stage_b_hash_from_real_file": false
+  },
+  "benchmark": {
+    "registry.registerComponent": {
+      "n": 10,
+      "mean_ms": 30.9,
+      "sd_ms": 0.96,
+      "median_ms": 30.58,
+      "p95_ms": 31.92,
+      "min_ms": 29.98,
+      "max_ms": 32.88,
+      "gas_mean": 236045,
+      "gas_min": 236045,
+      "gas_max": 236045
+    },
+    "v1.submitHotspotForecast": {
+      "n": 10,
+      "mean_ms": 26.38,
+      "sd_ms": 0.55,
+      "median_ms": 26.31,
+      "p95_ms": 26.86,
+      "min_ms": 25.5,
+      "max_ms": 27.38,
+      "gas_mean": 26432,
+      "gas_min": 26432,
+      "gas_max": 26432
+    },
+    "v1.submitContaminationVerdict": {
+      "n": 10,
+      "mean_ms": 27.69,
+      "sd_ms": 0.98,
+      "median_ms": 27.73,
+      "p95_ms": 28.76,
+      "min_ms": 26.39,
+      "max_ms": 29.26,
+      "gas_mean": 48819,
+      "gas_min": 48819,
+      "gas_max": 48819
+    },
+    "v1.submitDisposition": {
+      "n": 10,
+      "mean_ms": 29.58,
+      "sd_ms": 0.85,
+      "median_ms": 29.58,
+      "p95_ms": 30.13,
+      "min_ms": 28.34,
+      "max_ms": 31.54,
+      "gas_mean": 162959,
+      "gas_min": 162959,
+      "gas_max": 162959
+    },
+    "v1_cert.issueCertificate": {
+      "n": 10,
+      "mean_ms": 36.66,
+      "sd_ms": 5.37,
+      "median_ms": 34.54,
+      "p95_ms": 41.35,
+      "min_ms": 31.96,
+      "max_ms": 50.0,
+      "gas_mean": 213264,
+      "gas_min": 213264,
+      "gas_max": 213264
+    },
+    "v2.submitHotspotForecast": {
+      "n": 10,
+      "mean_ms": 41.52,
+      "sd_ms": 2.32,
+      "median_ms": 41.16,
+      "p95_ms": 42.5,
+      "min_ms": 39.32,
+      "max_ms": 47.37,
+      "gas_mean": 75745.8,
+      "gas_min": 75704,
+      "gas_max": 75762
+    },
+    "v2.submitContaminationVerdict": {
+      "n": 10,
+      "mean_ms": 41.96,
+      "sd_ms": 1.34,
+      "median_ms": 42.16,
+      "p95_ms": 43.06,
+      "min_ms": 39.47,
+      "max_ms": 44.12,
+      "gas_mean": 98014.8,
+      "gas_min": 97976,
+      "gas_max": 98046
+    },
+    "v2.submitDisposition": {
+      "n": 10,
+      "mean_ms": 47.11,
+      "sd_ms": 4.94,
+      "median_ms": 44.98,
+      "p95_ms": 54.77,
+      "min_ms": 42.77,
+      "max_ms": 56.61,
+      "gas_mean": 256342,
+      "gas_min": 256323,
+      "gas_max": 256364
+    },
+    "v2_cert.issueCertificate": {
+      "n": 10,
+      "mean_ms": 36.89,
+      "sd_ms": 6.34,
+      "median_ms": 33.76,
+      "p95_ms": 47.39,
+      "min_ms": 32.97,
+      "max_ms": 50.12,
+      "gas_mean": 217659,
+      "gas_min": 217659,
+      "gas_max": 217659
+    },
+    "v2_offchain_attestation_build_ms": {
+      "n": 30,
+      "mean_ms": 9.35,
+      "sd_ms": 0.81,
+      "median_ms": 9.07,
+      "p95_ms": 9.93,
+      "min_ms": 8.72,
+      "max_ms": 12.82
+    },
+    "overhead_submitHotspotForecast": {
+      "gas_increase": 49313.8,
+      "gas_ratio": 2.866,
+      "median_latency_increase_ms": 14.8
+    },
+    "overhead_submitContaminationVerdict": {
+      "gas_increase": 49195.8,
+      "gas_ratio": 2.008,
+      "median_latency_increase_ms": 14.4
+    },
+    "overhead_submitDisposition": {
+      "gas_increase": 93383,
+      "gas_ratio": 1.573,
+      "median_latency_increase_ms": 15.4
+    },
+    "registry.getComponent@manufacturer": {
+      "n": 100,
+      "mean_ms": 9.01,
+      "sd_ms": 2.21,
+      "median_ms": 8.19,
+      "p95_ms": 12.62,
+      "min_ms": 7.41,
+      "max_ms": 22.73
+    },
+    "audit_trail_query_4_calls": {
+      "n": 10,
+      "mean_ms": 33.09,
+      "sd_ms": 4.23,
+      "median_ms": 34.96,
+      "p95_ms": 36.85,
+      "min_ms": 27.91,
+      "max_ms": 38.84
+    }
+  },
+  "burst_throughput": {
+    "v1": {
+      "n_tx": 20,
+      "all_success": true,
+      "wall_s": 0.64,
+      "tx_per_s": 31.16,
+      "blocks_used": 20,
+      "max_tx_in_one_block": 1
+    },
+    "v2": {
+      "n_tx": 20,
+      "all_success": true,
+      "wall_s": 0.94,
+      "tx_per_s": 21.3,
+      "blocks_used": 20,
+      "max_tx_in_one_block": 1
+    }
+  },
+  "fault_injection": [
+    {
+      "failure_mode": "positive_control",
+      "case": "valid V1 oracle submission",
+      "contract": "V1",
+      "accepted": true,
+      "revert_reason": null,
+      "attack_blocked": null,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "positive_control",
+      "case": "valid V2 submission, 2-of-3 signatures",
+      "contract": "V2",
+      "accepted": true,
+      "revert_reason": null,
+      "attack_blocked": null,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "1_compromised_oracle",
+      "case": "holder of oracle key submits forged verdict",
+      "contract": "V1",
+      "accepted": true,
+      "revert_reason": null,
+      "attack_blocked": false,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "1_compromised_oracle",
+      "case": "relayer key + ONE stolen signer key (1 of 2 needed)",
+      "contract": "V2",
+      "accepted": false,
+      "revert_reason": "execution reverted: V2: insufficient signatures",
+      "attack_blocked": true,
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "1_compromised_oracle",
+      "case": "relayer key + attacker-made signature",
+      "contract": "V2",
+      "accepted": false,
+      "revert_reason": "execution reverted: V2: unknown signer",
+      "attack_blocked": true,
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "2_replay",
+      "case": "identical resubmission of a valid message",
+      "contract": "V1",
+      "accepted": true,
+      "revert_reason": null,
+      "attack_blocked": false,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "2_replay",
+      "case": "identical resubmission of a valid message",
+      "contract": "V2",
+      "accepted": false,
+      "revert_reason": "execution reverted: V2: replayed submission",
+      "attack_blocked": true,
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "3_stale_input",
+      "case": "observation 2 h old (V1 has no observation-time field)",
+      "contract": "V1",
+      "accepted": true,
+      "revert_reason": null,
+      "attack_blocked": false,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "3_stale_input",
+      "case": "observation 2 h old (max age 1 h)",
+      "contract": "V2",
+      "accepted": false,
+      "revert_reason": "execution reverted: V2: stale observation",
+      "attack_blocked": true,
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "3_stale_input",
+      "case": "observation dated 1 h in the future",
+      "contract": "V2",
+      "accepted": false,
+      "revert_reason": "execution reverted: V2: observation in future",
+      "attack_blocked": true,
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "4_unversioned_model",
+      "case": "output from an unregistered model (V1 has no model field)",
+      "contract": "V1",
+      "accepted": true,
+      "revert_reason": null,
+      "attack_blocked": false,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "4_unversioned_model",
+      "case": "output from an unregistered model hash",
+      "contract": "V2",
+      "accepted": false,
+      "revert_reason": "execution reverted: V2: model not approved",
+      "attack_blocked": true,
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "4_unversioned_model",
+      "case": "output from a model whose approval was revoked",
+      "contract": "V2",
+      "accepted": false,
+      "revert_reason": "execution reverted: V2: model not approved",
+      "attack_blocked": true,
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "extra_payload_tampering",
+      "case": "valid signatures over REUSE, submitted as DISPOSE",
+      "contract": "V2",
+      "accepted": false,
+      "revert_reason": "execution reverted: V2: unknown signer",
+      "attack_blocked": true,
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "extra_duplicate_signer",
+      "case": "same signer's signature counted twice",
+      "contract": "V2",
+      "accepted": false,
+      "revert_reason": "execution reverted: V2: signers not unique or not sorted",
+      "attack_blocked": true,
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "extra_non_oracle_sender",
+      "case": "non-oracle account submits",
+      "contract": "V1",
+      "accepted": false,
+      "revert_reason": "execution reverted: GovernanceEngine: caller is not oracle",
+      "attack_blocked": true,
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "failure_mode": "extra_non_oracle_sender",
+      "case": "non-oracle account submits valid attestation",
+      "contract": "V2",
+      "accepted": false,
+      "revert_reason": "execution reverted: V2: caller is not oracle",
+      "attack_blocked": true,
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    }
+  ],
+  "fault_summary": {
+    "v1_attacks_blocked": "1 of 5",
+    "v2_attacks_blocked": "10 of 10",
+    "all_outcomes_as_expected": true,
+    "v2_stored_model_hash_matches": true
+  }
+}

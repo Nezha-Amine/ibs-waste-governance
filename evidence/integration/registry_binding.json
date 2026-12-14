@@ -1,0 +1,41 @@
+{
+  "generated_utc": "2026-12-04T00:53:15.953865+00:00",
+  "n_components": 200,
+  "substituted": 45,
+  "threshold": 0.55,
+  "tx_ok": "200 of 200",
+  "onchain_matches_offchain": "200 of 200",
+  "write_latency_ms": {
+    "median": 1899.2,
+    "p95": 4294.1
+  },
+  "elapsed_s": 378.5,
+  "routes_all": {
+    "committed": 0.62,
+    "low_conf": 0.115,
+    "mismatch": 0.215,
+    "missed": 0.05
+  },
+  "correct_registration": {
+    "n": 155,
+    "committed": 0.8,
+    "mismatch_review": 0.071,
+    "committed_wrong_material": 0.0
+  },
+  "substituted_registration": {
+    "n": 45,
+    "caught_to_review": 1.0,
+    "caught_by_mismatch_rule": 0.7111,
+    "committed": 0.0
+  },
+  "with_registry_check": {
+    "committed_share": 0.62,
+    "committed_wrong_material": 0.0,
+    "committed_with_wrong_registry": 0.0
+  },
+  "without_registry_check": {
+    "committed_share": 0.835,
+    "committed_wrong_material": 0.0898,
+    "committed_with_wrong_registry": 0.1916
+  }
+}

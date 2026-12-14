@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper as below. Licenses: code and the Stage A model files are MIT; the detector weights models/best_v2.pt are AGPL-3.0; authored data and evidence files are CC BY 4.0 (see README, Licenses)."
+title: "A Prototype AI-Enabled Blockchain Framework for Auditable Construction Waste Governance with a Component Identity Layer for Industrialized Building Systems"
+version: "1.0.0"
+license: MIT
+# License notes: the code and the Stage A model files are MIT.
+# The detector weights models/best_v2.pt are a YOLOv8n model fine-tuned with
+# Ultralytics and are under AGPL-3.0 (https://www.ultralytics.com/license).
+# Authored data and evidence files are CC BY 4.0 (DATA_LICENSE.md). Rows derived
+# from CODD, Site A or Site B annotations come from those datasets; see DATA_LICENSE.md.
+authors:
+ - family-names: Amine
+   given-names: Nezha
+ - family-names: Hassan
+   given-names: Abid
+ - family-names: Farooqui
+   given-names: Rizwan
+keywords:
+ - industrialized building systems
+ - construction waste
+ - blockchain
+ - computer vision
+ - XGBoost
+ - Hyperledger Besu
+ - circular economy
+preferred-citation:
+  type: article
+  title: "A Prototype AI-Enabled Blockchain Framework for Auditable Construction Waste Governance with a Component Identity Layer for Industrialized Building Systems"
+  authors:
+    - family-names: Amine
+      given-names: Nezha
+    - family-names: Hassan
+      given-names: Abid
+    - family-names: Farooqui
+      given-names: Rizwan

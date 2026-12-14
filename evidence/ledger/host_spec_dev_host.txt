@@ -1,0 +1,54 @@
+Host specification for blockchain ledger runs (Windows laptop)
+Date recorded: 2026-12-14
+
+Values are copied verbatim from command output. Values marked "computed" were
+derived from the raw values and are not command output.
+
+CPU
+  Name: Intel(R) Core(TM) Ultra 7 155H
+  NumberOfCores: 16
+  NumberOfLogicalProcessors: 22
+
+Memory
+  TotalPhysicalMemory: 16507727872 bytes (computed: 15.37 GiB)
+
+Operating system
+  Caption: Microsoft Windows 11 Home Single Language
+  Version: 10.0.26300
+  BuildNumber: 26300
+
+Docker
+  Docker Desktop app version (registry Uninstall entry "Docker Desktop", DisplayVersion): 4.35.1
+  docker version, Server line: Docker Desktop 4.35.1 (173168)
+  Client Version: 27.3.1 (API version 1.47, OS/Arch windows/amd64, Context desktop-linux)
+  Engine Version: 27.3.1 (API version 1.47 (minimum version 1.24), OS/Arch linux/amd64)
+  containerd Version: 1.7.21
+  runc Version: 1.1.13
+  docker-init Version: 0.19.0
+
+docker info
+  CPUs: 22
+  Total Memory: 7994273792 bytes (computed: 7.45 GiB)
+  Server Version: 27.3.1
+  Kernel Version: 5.15.167.4-microsoft-standard-WSL2
+  Operating System: Docker Desktop
+
+Besu image
+  docker-compose.yml (network/docker-compose.yml): image: hyperledger/besu:${BESU_VERSION}
+  network/.env: BESU_VERSION=26.6.0
+  Resolved image: hyperledger/besu:26.6.0
+  Image Id: sha256:b3e326248d8d5c0ffd166195b4f2f0fe692d35a95f070413db42b4fefdbbd18e
+  RepoDigests: hyperledger/besu@sha256:b3e326248d8d5c0ffd166195b4f2f0fe692d35a95f070413db42b4fefdbbd18e
+  Created: 2026-06-04T00:31:36.590296847Z
+  Architecture/Os: amd64/linux
+  Network: 4 Besu nodes (bootnode, manufacturer, recycler, regulator), QBFT, chain ID 1337
+
+Commands used (PowerShell; no containers were started or stopped)
+  Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores, NumberOfLogicalProcessors
+  Get-CimInstance Win32_ComputerSystem | Select-Object TotalPhysicalMemory
+  Get-CimInstance Win32_OperatingSystem | Select-Object Caption, Version, BuildNumber
+  docker version
+  docker info --format "CPUs={{.NCPU}} TotalMemory={{.MemTotal}} ServerVersion={{.ServerVersion}} KernelVersion={{.KernelVersion}} OperatingSystem={{.OperatingSystem}}"
+  Get-ChildItem HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall | Get-ItemProperty | Where-Object { $_.DisplayName -like 'Docker Desktop*' } | Select-Object DisplayName, DisplayVersion
+  docker image inspect hyperledger/besu:26.6.0 --format "Id={{.Id}} RepoDigests={{json .RepoDigests}} Created={{.Created}} Architecture={{.Architecture}} Os={{.Os}}"
+  Read network/docker-compose.yml and network/.env (BESU_VERSION)

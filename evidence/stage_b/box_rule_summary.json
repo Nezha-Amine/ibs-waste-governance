@@ -1,0 +1,21 @@
+{
+ "threshold": 0.55,
+ "weights_sha256": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace",
+ "rule_a_largest_annotated": {
+  "images": 573,
+  "object_found": 0.9912739965095986,
+  "label_correct_all": 0.9389179755671903,
+  "committed_at_055": 0.9650959860383944,
+  "correct_among_committed": 0.9602169981916817,
+  "background_selected": 0.0
+ },
+ "rule_b_largest_predicted": {
+  "images": 573,
+  "object_found": 1.0,
+  "label_correct_all": 0.924956369982548,
+  "committed_at_055": 0.9336823734729494,
+  "correct_among_committed": 0.9644859813084112,
+  "background_selected": 0.019197207678883072
+ },
+ "same_object_share": 0.9476439790575916
+}

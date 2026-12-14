@@ -1,0 +1,176 @@
+{
+ "purpose": "Model files and model hashes behind the live runs L1 to L12 (Table 9).",
+ "files_sha256": {
+  "scripts/stage_c_disposition_v3.py": "4240958a5da0d5b817f022ee2131225f4a89458f6a86a56ce35292f8c62c90cb",
+  "stage_c/stage_c_disposition_v3.py": "4240958a5da0d5b817f022ee2131225f4a89458f6a86a56ce35292f8c62c90cb",
+  "models/best_v2.pt": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace",
+  "models/xgboost_tuned.joblib": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a"
+ },
+ "rule_file_note": "The live scripts hash scripts/stage_c_disposition_v3.py; stage_c/stage_c_disposition_v3.py is a byte-identical copy. No evidence JSON records the rule-file SHA-256; the shipped file is the one the README states was used, and the derived ids below assume it.",
+ "derived_model_ids": {
+  "formula_source": "scripts/live_loop_v3os.py lines 193, 194, 206; scripts/live_loop_v3.py lines 115, 116, 127; k32 = Web3.keccak (scripts/v3_bench_faults.py line 39)",
+  "stage_a": "0x8f8be931c7bc6b94b92c2666d16342f640b3f971c986dd155f1cef29ac722719",
+  "stage_b": "0x9632d40af3e30e6a4da9565c0563ec6b71f7248e98a3dab36d9153a01560859a",
+  "stage_c": "0x494453f74eb9756ec1a229078c1cde92553bc9c78ae5ffa2829d27ddd3b03dda",
+  "pair_stage_b_stage_c": "0xdac68a0fc76354a3434415800789390a45f665f96a59a5987bc7665f032dea13",
+  "approved_in_constructor": "[stage_a, disposition]; disposition = pair_stage_b_stage_c with --n4, stage_c without"
+ },
+ "recorded_per_run": {
+  "L1": {
+   "file": "evidence/integration/live_loop_v3_allverify.json",
+   "rules": "stage_c_disposition_v3.py",
+   "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+   },
+   "disposition_model_hash": "not recorded",
+   "n_signers": "not recorded",
+   "recorded_stage_a_equals_shipped": true,
+   "recorded_stage_b_equals_shipped": true,
+   "approved_disposition_id_by_script": "stage_c (n_signers not recorded; the script uses stage_c without --n4)"
+  },
+  "L2": {
+   "file": "evidence/integration/live_loop_v3_blindthird.json",
+   "rules": "stage_c_disposition_v3.py",
+   "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+   },
+   "disposition_model_hash": "not recorded",
+   "n_signers": "not recorded",
+   "recorded_stage_a_equals_shipped": true,
+   "recorded_stage_b_equals_shipped": true,
+   "approved_disposition_id_by_script": "stage_c (n_signers not recorded; the script uses stage_c without --n4)"
+  },
+  "L3": {
+   "file": "evidence/integration/live_loop_v3_blindthird_match.json",
+   "rules": "stage_c_disposition_v3.py",
+   "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+   },
+   "disposition_model_hash": "not recorded",
+   "n_signers": "not recorded",
+   "recorded_stage_a_equals_shipped": true,
+   "recorded_stage_b_equals_shipped": true,
+   "approved_disposition_id_by_script": "stage_c (n_signers not recorded; the script uses stage_c without --n4)"
+  },
+  "L4": {
+   "file": "evidence/integration/live_loop_v3_blindthird_exop_match.json",
+   "rules": "stage_c_disposition_v3.py",
+   "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+   },
+   "disposition_model_hash": "not recorded",
+   "n_signers": "not recorded",
+   "recorded_stage_a_equals_shipped": true,
+   "recorded_stage_b_equals_shipped": true,
+   "approved_disposition_id_by_script": "stage_c (n_signers not recorded; the script uses stage_c without --n4)"
+  },
+  "L5": {
+   "file": "evidence/integration/live_loop_v3_allverify_exop_match.json",
+   "rules": "stage_c_disposition_v3.py",
+   "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+   },
+   "disposition_model_hash": "not recorded",
+   "n_signers": "not recorded",
+   "recorded_stage_a_equals_shipped": true,
+   "recorded_stage_b_equals_shipped": true,
+   "approved_disposition_id_by_script": "stage_c (n_signers not recorded; the script uses stage_c without --n4)"
+  },
+  "L6": {
+   "file": "evidence/integration/live_loop_v3_blindthird_exop_match_n4.json",
+   "rules": "stage_c_disposition_v3.py",
+   "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+   },
+   "disposition_model_hash": "pair(stage_b, stage_c)",
+   "n_signers": 4,
+   "recorded_stage_a_equals_shipped": true,
+   "recorded_stage_b_equals_shipped": true,
+   "approved_disposition_id_by_script": "pair"
+  },
+  "L7": {
+   "file": "evidence/integration/live_loop_v3_allverify_exop_match_n4_absent-regulator.json",
+   "rules": "stage_c_disposition_v3.py",
+   "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+   },
+   "disposition_model_hash": "pair(stage_b, stage_c)",
+   "n_signers": 4,
+   "recorded_stage_a_equals_shipped": true,
+   "recorded_stage_b_equals_shipped": true,
+   "approved_disposition_id_by_script": "pair"
+  },
+  "L8": {
+   "file": "evidence/integration/live_loop_v3os_L8.json",
+   "rules": "stage_c_disposition_v3.py",
+   "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+   },
+   "disposition_model_hash": "stage_c",
+   "n_signers": 3,
+   "recorded_stage_a_equals_shipped": true,
+   "recorded_stage_b_equals_shipped": true,
+   "approved_disposition_id_by_script": "stage_c"
+  },
+  "L9": {
+   "file": "evidence/integration/live_loop_v3os_L9.json",
+   "rules": "stage_c_disposition_v3.py",
+   "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+   },
+   "disposition_model_hash": "stage_c",
+   "n_signers": 3,
+   "recorded_stage_a_equals_shipped": true,
+   "recorded_stage_b_equals_shipped": true,
+   "approved_disposition_id_by_script": "stage_c"
+  },
+  "L10": {
+   "file": "evidence/integration/live_loop_v3os_L10.json",
+   "rules": "stage_c_disposition_v3.py",
+   "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+   },
+   "disposition_model_hash": "pair(stage_b, stage_c)",
+   "n_signers": 4,
+   "recorded_stage_a_equals_shipped": true,
+   "recorded_stage_b_equals_shipped": true,
+   "approved_disposition_id_by_script": "pair"
+  },
+  "L11": {
+   "file": "evidence/integration/live_loop_v3os_L11.json",
+   "rules": "stage_c_disposition_v3.py",
+   "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+   },
+   "disposition_model_hash": "pair(stage_b, stage_c)",
+   "n_signers": 4,
+   "recorded_stage_a_equals_shipped": true,
+   "recorded_stage_b_equals_shipped": true,
+   "approved_disposition_id_by_script": "pair"
+  },
+  "L12": {
+   "file": "evidence/integration/live_loop_v3os_L12.json",
+   "rules": "stage_c_disposition_v3.py",
+   "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+   },
+   "disposition_model_hash": "pair(stage_b, stage_c)",
+   "n_signers": 4,
+   "recorded_stage_a_equals_shipped": true,
+   "recorded_stage_b_equals_shipped": true,
+   "approved_disposition_id_by_script": "pair"
+  }
+ }
+}

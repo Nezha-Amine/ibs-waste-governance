@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-12-14T08:44:12.410709+00:00",
+  "chain_id": 1337,
+  "senders": 40,
+  "per_sender": 10,
+  "throughput": {
+    "n_tx": 400,
+    "all_success": true,
+    "wall_s": 16.97,
+    "tx_per_s": 23.57,
+    "blocks_used": 8,
+    "block_span": 8,
+    "mean_tx_per_block": 50,
+    "max_tx_in_one_block": 77,
+    "gas_per_tx_mean": 236085.8,
+    "max_gas_in_one_block": 18178537
+  },
+  "mode": "throughput_only"
+}

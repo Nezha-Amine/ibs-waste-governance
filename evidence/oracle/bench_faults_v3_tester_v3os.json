@@ -1,0 +1,422 @@
+{
+  "generated_utc": "2026-12-09T13:28:51.395338+00:00",
+  "backend": "tester",
+  "chain_id": 131277322940537,
+  "compiler": "0.8.20+commit.a1b79de6.Emscripten.clang",
+  "n_per_operation": 30,
+  "deployed_size_bytes": {
+    "ComponentRegistry": 4074,
+    "GovernanceEngine": 2925,
+    "ComplianceCertificate": 2987,
+    "GovernanceEngineV2": 7226,
+    "GovernanceEngineV3": 10413
+  },
+  "deployment_gas": {
+    "GovernanceEngineV3": 2853336,
+    "GovernanceEngineV2": 1684255
+  },
+  "v3_config": {
+    "admins": [
+      "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf",
+      "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+      "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69"
+    ],
+    "admin_threshold": 2,
+    "signers": [
+      "0x0112a931Cda7682F87A48a8aB399c548D4550b3A",
+      "0x36252Ee596d692fC33f9B76383F4500D4930b95E",
+      "0x5c0DDC4Bc88Bf112619fEDE87B15409390D41D06"
+    ],
+    "channel_operator_signers": {
+      "1": "0x5c0DDC4Bc88Bf112619fEDE87B15409390D41D06",
+      "2": "0x36252Ee596d692fC33f9B76383F4500D4930b95E",
+      "3": "0x0112a931Cda7682F87A48a8aB399c548D4550b3A"
+    },
+    "threshold": 2,
+    "relayers": [
+      "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf",
+      "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+      "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69"
+    ],
+    "max_age_s": 3600
+  },
+  "benchmark": {
+    "v2.submitHotspotForecast": {
+      "n": 30,
+      "mean_ms": 130.13,
+      "median_ms": 128.24,
+      "p95_ms": 162.97,
+      "min_ms": 90.42,
+      "max_ms": 175.29,
+      "gas_mean": 75793,
+      "gas_median": 75793.0,
+      "gas_p95": 75822
+    },
+    "v2.submitContaminationVerdict": {
+      "n": 30,
+      "mean_ms": 150.5,
+      "median_ms": 140.69,
+      "p95_ms": 193.01,
+      "min_ms": 98.55,
+      "max_ms": 360.75,
+      "gas_mean": 98075.5,
+      "gas_median": 98077.0,
+      "gas_p95": 98094
+    },
+    "v2.submitDisposition": {
+      "n": 30,
+      "mean_ms": 165.22,
+      "median_ms": 159.34,
+      "p95_ms": 222.82,
+      "min_ms": 118.73,
+      "max_ms": 254.95,
+      "gas_mean": 256400.1,
+      "gas_median": 256395.0,
+      "gas_p95": 256424
+    },
+    "v3.submitHotspotForecast": {
+      "n": 30,
+      "mean_ms": 143.69,
+      "median_ms": 141.89,
+      "p95_ms": 208.94,
+      "min_ms": 96.36,
+      "max_ms": 217.32,
+      "gas_mean": 79106.3,
+      "gas_median": 79104.5,
+      "gas_p95": 79119
+    },
+    "v3.submitContaminationVerdict": {
+      "n": 30,
+      "mean_ms": 122.98,
+      "median_ms": 120.25,
+      "p95_ms": 163.24,
+      "min_ms": 83.13,
+      "max_ms": 189.88,
+      "gas_mean": 101454.3,
+      "gas_median": 101452.0,
+      "gas_p95": 101469
+    },
+    "v3.submitDisposition": {
+      "n": 30,
+      "mean_ms": 195.99,
+      "median_ms": 144.11,
+      "p95_ms": 406.78,
+      "min_ms": 88.67,
+      "max_ms": 754.74,
+      "gas_mean": 281986.3,
+      "gas_median": 281986.0,
+      "gas_p95": 282003
+    },
+    "v3_cert.issueCertificate": {
+      "n": 30,
+      "mean_ms": 337.81,
+      "median_ms": 264.27,
+      "p95_ms": 703.28,
+      "min_ms": 66.47,
+      "max_ms": 765.18,
+      "gas_mean": 199903,
+      "gas_median": 199907.0,
+      "gas_p95": 199907
+    },
+    "v3_minus_v2_gas_submitHotspotForecast": 3313.3,
+    "v3_minus_v2_gas_submitContaminationVerdict": 3378.8,
+    "v3_minus_v2_gas_submitDisposition": 25586.2,
+    "v3_admin_change_2_of_3": {
+      "gas_first_approval": 76897,
+      "gas_executing_approval": 129201,
+      "latency_ms": [
+        415.5,
+        360.0
+      ],
+      "executed": true
+    }
+  },
+  "disposition_overwrite_check": {
+    "second_quorum_signers": [
+      "0x36252Ee596d692fC33f9B76383F4500D4930b95E",
+      "0xda849Ea8780c1D577062a40b85427a5AC45cCF55"
+    ],
+    "second_quorum_relayer": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+    "revert_reason_is_already_recorded": true,
+    "stored_decision_after": "REUSE",
+    "stored_reason_after": "Condition 0.82; provenance favourable"
+  },
+  "fault_injection": [
+    {
+      "group": "positive_control",
+      "case": "valid submission, 2-of-3 signatures, manufacturer relayer",
+      "accepted": true,
+      "revert_reason": null,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "relayer_censorship",
+      "case": "manufacturer relayer withholds; recycler relayer submits the same attestation",
+      "accepted": true,
+      "revert_reason": null,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "positive_control",
+      "case": "observation 30 s ahead of block time (within 60 s skew)",
+      "accepted": true,
+      "revert_reason": null,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "1_compromised_key",
+      "case": "relayer + ONE signer key (2 needed)",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: insufficient signatures",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "1_compromised_key",
+      "case": "operator's own signer key + one other signer (operator key does not count)",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: insufficient signatures",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "1_compromised_key",
+      "case": "relayer + attacker-made signature",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: unknown signer",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "1_compromised_key",
+      "case": "unregistered account submits a valid attestation",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: caller is not a relayer",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "2_replay",
+      "case": "identical resubmission",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: replayed submission",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "2_replay",
+      "case": "cross-channel: disposition attestation submitted as contamination verdict",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: unknown signer",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "2_replay",
+      "case": "cross-contract: attestation for one instance sent to another",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: unknown signer",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "2_replay",
+      "case": "cross-chain: attestation signed for another chain id",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: unknown signer",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "3_stale_input",
+      "case": "observation 2 h old (max age 1 h)",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: stale observation",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "3_stale_input",
+      "case": "observation 1 h in the future",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: observation in future",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "4_model_provenance",
+      "case": "unapproved model hash",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: model not approved",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "signature_encoding",
+      "case": "high-s (malleated) signature",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: malleable signature",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "signature_encoding",
+      "case": "signer array not sorted",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: signers not unique or not sorted",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "signature_encoding",
+      "case": "same signer's signature twice",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: signers not unique or not sorted",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "input_binding",
+      "case": "signatures over image A submitted with the hash of image B",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: unknown signer",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "payload_tampering",
+      "case": "signatures over REUSE submitted as DISPOSE",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: unknown signer",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "admin_compromise",
+      "case": "one administrator calls setSigner directly",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: needs consortium approval",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "admin_compromise",
+      "case": "one administrator approves adding an attacker signer: change pending",
+      "accepted": true,
+      "revert_reason": null,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "admin_compromise",
+      "case": "same administrator approves the same change again",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: already approved",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "admin_compromise",
+      "case": "attacker signer + one real signer after the single approval",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: unknown signer",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "admin_compromise",
+      "case": "non-administrator approves an administrative change",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: caller is not an administrator",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "admin_change",
+      "case": "change that would leave no quorum without the operator (threshold 3 of 3)",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: quorum unreachable without the operator",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "admin_change",
+      "case": "2-of-3 administrators add a fourth signer: change executed",
+      "accepted": true,
+      "revert_reason": null,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "admin_compromise",
+      "case": "approval given before another change executed, completed afterwards: not executed",
+      "accepted": true,
+      "revert_reason": null,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "admin_compromise",
+      "case": "one administrator re-approves an executed change: nothing re-executes",
+      "accepted": true,
+      "revert_reason": null,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "admin_change",
+      "case": "2-of-3 administrators revoke a signer: change executed",
+      "accepted": true,
+      "revert_reason": null,
+      "expected_accepted": true,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "signer_revocation",
+      "case": "attestation signed before the signer was revoked",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: unknown signer",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "4_model_provenance",
+      "case": "model whose approval was revoked by 2-of-3 administrators",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: model not approved",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "certificate",
+      "case": "certificate requested for a component with no recorded disposition",
+      "accepted": false,
+      "revert_reason": "execution reverted: ComplianceCertificate: no disposition recorded",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    },
+    {
+      "group": "disposition_overwrite",
+      "case": "second valid quorum submits a different disposition for a recorded component",
+      "accepted": false,
+      "revert_reason": "execution reverted: V3: disposition already recorded",
+      "expected_accepted": false,
+      "outcome_as_expected": true
+    }
+  ],
+  "fault_summary": {
+    "negative_cases": 25,
+    "negative_rejected": 25,
+    "positive_cases": 8,
+    "positive_accepted": 8,
+    "all_outcomes_as_expected": true,
+    "stored_provenance": {
+      "model_hash_ok": true,
+      "input_hash_ok": true,
+      "relayer": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf"
+    }
+  }
+}

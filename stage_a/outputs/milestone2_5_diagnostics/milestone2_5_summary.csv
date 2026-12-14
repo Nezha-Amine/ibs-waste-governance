@@ -1,0 +1,10 @@
+Check,Result,Note
+Label-shuffle leakage test,PASS,shuffled AUC=0.5316 vs majority=0.6196
+Encoding effect on XGB AUC,delta=0.0003,rerun if >0.02
+RF vs XGB AUC difference,NOT clear,"CI=(-0.0002, 0.0334)"
+XGB ROC-AUC 95% CI,"(0.8059, 0.8982)",
+Calibration ECE,0.0867,lower is better
+SHAP material stability (of 3),3,
+GroupKFold drop (project/supplier),0.0091,leakage concern if >0.05
+"GroupKFold drop (material, context)",0.2926,"EXPECTED to be large; extrapolation, not leakage"
+RECOMMENDATION,KEEP — Milestone 2 results are robust,

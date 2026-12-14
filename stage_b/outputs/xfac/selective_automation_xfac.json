@@ -1,0 +1,70 @@
+{
+  "siteA": {
+    "n_objects": 6372,
+    "missed": 0.11785938480853735,
+    "ece": 0.4982358233309293,
+    "coverage_at_055": 0.49403640929064657,
+    "material_accuracy_at_055": 0.06670902160101652,
+    "errors_and_misses_deferred_at_055": 0.503800033778078,
+    "material_accuracy_no_threshold": 0.08023483365949119,
+    "top_confusions": {
+      "wood->foam": 624,
+      "concrete->plastic": 624,
+      "brick->foam": 614,
+      "wood->plastic": 570,
+      "concrete->general_w": 569,
+      "concrete->foam": 477
+    }
+  },
+  "codd_ref_A": {
+    "n_objects": 1440,
+    "missed": 0.04652777777777778,
+    "ece": 0.08387132572350671,
+    "coverage_at_055": 0.8513888888888889,
+    "material_accuracy_at_055": 0.9420880913539967,
+    "errors_and_misses_deferred_at_055": 0.6098901098901099,
+    "material_accuracy_no_threshold": 0.9162418062636563,
+    "top_confusions": {
+      "plastic->pipes": 24,
+      "plastic->general_w": 18,
+      "plastic->foam": 14,
+      "concrete->foam": 13,
+      "wood->foam": 9,
+      "wood->general_w": 9
+    }
+  },
+  "siteB": {
+    "n_objects": 3151,
+    "missed": 0.44049508092668993,
+    "ece": 0.3004820003103987,
+    "coverage_at_055": 0.17613456045699777,
+    "material_accuracy_at_055": 0.0918918918918919,
+    "errors_and_misses_deferred_at_055": 0.8334434897554528,
+    "material_accuracy_no_threshold": 0.07090187180941576,
+    "top_confusions": {
+      "plastic->general_w": 477,
+      "concrete->general_w": 348,
+      "wood->general_w": 287,
+      "wood->plastic": 125,
+      "concrete->plastic": 123,
+      "gypsum_board->general_w": 65
+    }
+  },
+  "codd_ref_B": {
+    "n_objects": 1406,
+    "missed": 0.05405405405405406,
+    "ece": 0.08288555984154226,
+    "coverage_at_055": 0.8357041251778093,
+    "material_accuracy_at_055": 0.9327659574468085,
+    "errors_and_misses_deferred_at_055": 0.6201923076923077,
+    "material_accuracy_no_threshold": 0.9007518796992481,
+    "top_confusions": {
+      "plastic->pipes": 24,
+      "plastic->general_w": 18,
+      "plastic->foam": 14,
+      "concrete->foam": 13,
+      "gypsum_board->foam": 12,
+      "gypsum_board->general_w": 10
+    }
+  }
+}

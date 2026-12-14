@@ -1,0 +1,26 @@
+project_id,building_type,city,floors,gfa_m2,base_wgr,prefab_rate_pct,construction_method,start_date
+PRJ-5506,Commercial Office,Hong Kong,45,23130,0.0115,76.0,IBS,2020-10-12
+PRJ-5102,Residential High-Rise,Kuala Lumpur,32,36864,0.01539,87.8,IBS,2021-04-13
+PRJ-1430,Mixed-Use,Dubai,13,8346,0.01968,64.7,IBS,2023-03-18
+PRJ-8570,Commercial Office,Melbourne,15,11070,0.01729,72.4,IBS,2022-04-09
+PRJ-5625,Mixed-Use,Singapore,30,14100,0.02092,70.2,IBS,2020-06-25
+PRJ-2453,Mixed-Use,Shenzhen,15,15765,0.02107,60.9,IBS,2020-01-24
+PRJ-3247,Institutional,Melbourne,22,22814,0.0177,69.1,IBS,2020-08-02
+PRJ-8925,Mixed-Use,Singapore,40,35760,0.01401,63.8,IBS,2023-03-29
+PRJ-5221,Institutional,Melbourne,37,25234,0.01996,86.2,IBS,2020-03-01
+PRJ-2204,Institutional,Dubai,17,13328,0.02117,49.5,IBS,2022-09-19
+PRJ-9270,Mixed-Use,Dubai,23,24771,0.01677,78.8,IBS,2021-12-04
+PRJ-6174,Industrial,Kuala Lumpur,38,15922,0.01617,82.9,IBS,2021-07-02
+PRJ-6583,Residential High-Rise,Melbourne,20,10200,0.01657,69.3,IBS,2021-11-14
+PRJ-4969,Institutional,Hong Kong,34,15946,0.01273,79.3,IBS,2022-08-22
+PRJ-8116,Institutional,Singapore,32,32352,0.01905,68.3,IBS,2021-07-31
+PRJ-2250,Commercial Office,London,31,14725,0.01667,64.9,IBS,2022-05-09
+PRJ-3063,Institutional,London,8,9384,0.02043,67.6,IBS,2020-01-13
+PRJ-7190,Institutional,Hong Kong,7,4746,0.01919,81.2,IBS,2021-07-06
+PRJ-9216,Commercial Office,London,8,3728,0.01417,51.8,IBS,2021-06-30
+PRJ-7223,Residential High-Rise,London,35,20265,0.01665,63.8,IBS,2020-05-12
+PRJ-4896,Commercial Office,Shenzhen,45,19530,0.02029,44.4,IBS,2021-10-22
+PRJ-7470,Commercial Office,Kuala Lumpur,21,10731,0.01932,80.5,IBS,2023-02-10
+PRJ-1989,Industrial,Melbourne,9,8145,0.01557,51.5,IBS,2022-05-30
+PRJ-2770,Institutional,Shenzhen,32,33376,0.02343,62.7,IBS,2022-03-03
+PRJ-3549,Industrial,Dubai,45,48600,0.01542,61.5,IBS,2023-10-29

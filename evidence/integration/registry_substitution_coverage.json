@@ -1,0 +1,107 @@
+{
+ "random_0.01": {
+  "stopped": 99.32,
+  "wrong_reg": 0.01,
+  "coverage": 75.65,
+  "wrong_reg_nocheck": 0.98,
+  "coverage_nocheck": 83.33
+ },
+ "random_0.05": {
+  "stopped": 99.23,
+  "wrong_reg": 0.05,
+  "coverage": 72.63,
+  "wrong_reg_nocheck": 4.99,
+  "coverage_nocheck": 83.33
+ },
+ "random_0.1": {
+  "stopped": 99.21,
+  "wrong_reg": 0.12,
+  "coverage": 68.85,
+  "wrong_reg_nocheck": 10.0,
+  "coverage_nocheck": 83.33
+ },
+ "random_0.2": {
+  "stopped": 99.22,
+  "wrong_reg": 0.26,
+  "coverage": 61.26,
+  "wrong_reg_nocheck": 20.02,
+  "coverage_nocheck": 83.33
+ },
+ "random_0.3": {
+  "stopped": 99.22,
+  "wrong_reg": 0.43,
+  "coverage": 53.7,
+  "wrong_reg_nocheck": 30.01,
+  "coverage_nocheck": 83.33
+ },
+ "lookalike_0.01": {
+  "stopped": 96.68,
+  "wrong_reg": 0.04,
+  "coverage": 75.68,
+  "wrong_reg_nocheck": 0.98,
+  "coverage_nocheck": 83.33
+ },
+ "lookalike_0.05": {
+  "stopped": 96.61,
+  "wrong_reg": 0.23,
+  "coverage": 72.74,
+  "wrong_reg_nocheck": 5.0,
+  "coverage_nocheck": 83.33
+ },
+ "lookalike_0.1": {
+  "stopped": 96.61,
+  "wrong_reg": 0.49,
+  "coverage": 69.08,
+  "wrong_reg_nocheck": 10.02,
+  "coverage_nocheck": 83.33
+ },
+ "lookalike_0.2": {
+  "stopped": 96.63,
+  "wrong_reg": 1.09,
+  "coverage": 61.78,
+  "wrong_reg_nocheck": 20.01,
+  "coverage_nocheck": 83.33
+ },
+ "lookalike_0.3": {
+  "stopped": 96.61,
+  "wrong_reg": 1.87,
+  "coverage": 54.49,
+  "wrong_reg_nocheck": 30.0,
+  "coverage_nocheck": 83.33
+ },
+ "ibs_plausible_0.01": {
+  "stopped": 99.79,
+  "wrong_reg": 0.0,
+  "coverage": 84.52,
+  "wrong_reg_nocheck": 0.98,
+  "coverage_nocheck": 91.85
+ },
+ "ibs_plausible_0.05": {
+  "stopped": 99.66,
+  "wrong_reg": 0.02,
+  "coverage": 81.09,
+  "wrong_reg_nocheck": 5.0,
+  "coverage_nocheck": 91.85
+ },
+ "ibs_plausible_0.1": {
+  "stopped": 99.67,
+  "wrong_reg": 0.04,
+  "coverage": 76.9,
+  "wrong_reg_nocheck": 9.98,
+  "coverage_nocheck": 91.85
+ },
+ "ibs_plausible_0.2": {
+  "stopped": 99.72,
+  "wrong_reg": 0.08,
+  "coverage": 68.32,
+  "wrong_reg_nocheck": 20.01,
+  "coverage_nocheck": 91.85
+ },
+ "ibs_plausible_0.3": {
+  "stopped": 99.66,
+  "wrong_reg": 0.17,
+  "coverage": 59.88,
+  "wrong_reg_nocheck": 29.97,
+  "coverage_nocheck": 91.85
+ }
+}

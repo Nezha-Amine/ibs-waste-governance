@@ -1,0 +1,33 @@
+{
+  "generated_utc": "2026-12-04T02:25:46.164670+00:00",
+  "n_components": 40,
+  "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+  },
+  "honest": {
+    "n": 36,
+    "verifier_agreed": 1.0,
+    "written": 1.0,
+    "onchain_matches_offchain": 1.0,
+    "hotspot_written": 1.0,
+    "routes": {
+      "committed": 0.7222,
+      "low_conf": 0.0,
+      "mismatch": 0.25,
+      "missed": 0.0278
+    },
+    "committed_wrong_material": 0.0,
+    "substituted_caught": 1.0
+  },
+  "tampered": {
+    "n": 4,
+    "verifier_refused": 1.0,
+    "rejected_by_contract": 0.0
+  },
+  "latency_ms": {
+    "inference_cpu_median": 128.6,
+    "end_to_end_median": 6157.2,
+    "end_to_end_p95": 6426.9
+  }
+}

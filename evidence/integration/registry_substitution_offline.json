@@ -1,0 +1,107 @@
+{
+ "random_0.01": {
+  "stopped": 99.32,
+  "by_R0": 16.56,
+  "by_R2": 82.77,
+  "committed": 0.68,
+  "correct_to_review": 8.32
+ },
+ "random_0.05": {
+  "stopped": 99.23,
+  "by_R0": 16.88,
+  "by_R2": 82.35,
+  "committed": 0.77,
+  "correct_to_review": 8.32
+ },
+ "random_0.1": {
+  "stopped": 99.21,
+  "by_R0": 16.71,
+  "by_R2": 82.49,
+  "committed": 0.79,
+  "correct_to_review": 8.31
+ },
+ "random_0.2": {
+  "stopped": 99.22,
+  "by_R0": 16.6,
+  "by_R2": 82.62,
+  "committed": 0.78,
+  "correct_to_review": 8.32
+ },
+ "random_0.3": {
+  "stopped": 99.22,
+  "by_R0": 16.68,
+  "by_R2": 82.55,
+  "committed": 0.78,
+  "correct_to_review": 8.33
+ },
+ "lookalike_0.01": {
+  "stopped": 96.68,
+  "by_R0": 16.7,
+  "by_R2": 79.98,
+  "committed": 3.32,
+  "correct_to_review": 8.32
+ },
+ "lookalike_0.05": {
+  "stopped": 96.61,
+  "by_R0": 16.68,
+  "by_R2": 79.93,
+  "committed": 3.39,
+  "correct_to_review": 8.32
+ },
+ "lookalike_0.1": {
+  "stopped": 96.61,
+  "by_R0": 16.59,
+  "by_R2": 80.02,
+  "committed": 3.39,
+  "correct_to_review": 8.33
+ },
+ "lookalike_0.2": {
+  "stopped": 96.63,
+  "by_R0": 16.66,
+  "by_R2": 79.97,
+  "committed": 3.37,
+  "correct_to_review": 8.33
+ },
+ "lookalike_0.3": {
+  "stopped": 96.61,
+  "by_R0": 16.65,
+  "by_R2": 79.95,
+  "committed": 3.39,
+  "correct_to_review": 8.33
+ },
+ "ibs_plausible_0.01": {
+  "stopped": 99.79,
+  "by_R0": 8.02,
+  "by_R2": 91.77,
+  "committed": 0.21,
+  "correct_to_review": 7.07
+ },
+ "ibs_plausible_0.05": {
+  "stopped": 99.66,
+  "by_R0": 7.83,
+  "by_R2": 91.83,
+  "committed": 0.34,
+  "correct_to_review": 7.08
+ },
+ "ibs_plausible_0.1": {
+  "stopped": 99.67,
+  "by_R0": 8.18,
+  "by_R2": 91.49,
+  "committed": 0.33,
+  "correct_to_review": 7.03
+ },
+ "ibs_plausible_0.2": {
+  "stopped": 99.72,
+  "by_R0": 8.16,
+  "by_R2": 91.56,
+  "committed": 0.28,
+  "correct_to_review": 7.08
+ },
+ "ibs_plausible_0.3": {
+  "stopped": 99.66,
+  "by_R0": 8.16,
+  "by_R2": 91.51,
+  "committed": 0.34,
+  "correct_to_review": 7.06
+ }
+}

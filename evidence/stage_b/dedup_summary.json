@@ -1,0 +1,283 @@
+{
+  "val_ultralytics": {
+    "full": {
+      "images": 573,
+      "map50": 0.804,
+      "map50_95": 0.754,
+      "precision": 0.905,
+      "recall": 0.726,
+      "per_class_ap50": {
+        "brick": 0.973,
+        "concrete": 0.962,
+        "foam": 0.824,
+        "general_w": 0.757,
+        "gypsum_board": 0.859,
+        "pipes": 0.7,
+        "plastic": 0.589,
+        "stone": 0.554,
+        "tile": 0.933,
+        "wood": 0.886
+      }
+    },
+    "no_frame_phash_le6": {
+      "images": 264,
+      "map50": 0.723,
+      "map50_95": 0.674,
+      "precision": 0.886,
+      "recall": 0.655,
+      "per_class_ap50": {
+        "brick": 0.971,
+        "concrete": 0.951,
+        "foam": 0.812,
+        "general_w": 0.718,
+        "gypsum_board": 0.834,
+        "pipes": 0.559,
+        "plastic": 0.535,
+        "stone": 0.094,
+        "tile": 0.922,
+        "wood": 0.831
+      }
+    },
+    "no_object_cos_ge0.95_any": {
+      "images": 535,
+      "map50": 0.798,
+      "map50_95": 0.75,
+      "precision": 0.897,
+      "recall": 0.736,
+      "per_class_ap50": {
+        "brick": 0.973,
+        "concrete": 0.962,
+        "foam": 0.824,
+        "general_w": 0.741,
+        "gypsum_board": 0.859,
+        "pipes": 0.674,
+        "plastic": 0.564,
+        "stone": 0.554,
+        "tile": 0.933,
+        "wood": 0.896
+      }
+    },
+    "no_object_cos_ge0.90_any": {
+      "images": 442,
+      "map50": 0.764,
+      "map50_95": 0.713,
+      "precision": 0.886,
+      "recall": 0.707,
+      "per_class_ap50": {
+        "brick": 0.959,
+        "concrete": 0.926,
+        "foam": 0.824,
+        "general_w": 0.713,
+        "gypsum_board": 0.844,
+        "pipes": 0.581,
+        "plastic": 0.564,
+        "stone": 0.445,
+        "tile": 0.893,
+        "wood": 0.891
+      }
+    },
+    "no_object_cos_ge0.95_mean": {
+      "images": 573,
+      "map50": 0.804,
+      "map50_95": 0.754,
+      "precision": 0.905,
+      "recall": 0.726,
+      "per_class_ap50": {
+        "brick": 0.973,
+        "concrete": 0.962,
+        "foam": 0.824,
+        "general_w": 0.757,
+        "gypsum_board": 0.859,
+        "pipes": 0.7,
+        "plastic": 0.589,
+        "stone": 0.554,
+        "tile": 0.933,
+        "wood": 0.886
+      }
+    }
+  },
+  "selective": {
+    "full": {
+      "0.55": {
+        "coverage": 0.8263,
+        "accuracy": 0.9219,
+        "missed": 0.0484,
+        "record_precision": 0.8937,
+        "records": 2748,
+        "objects": 3224
+      },
+      "0.67": {
+        "coverage": 0.7999,
+        "accuracy": 0.936,
+        "missed": 0.0484,
+        "record_precision": 0.9179,
+        "records": 2630,
+        "objects": 3224
+      },
+      "0.86": {
+        "coverage": 0.7249,
+        "accuracy": 0.9611,
+        "missed": 0.0484,
+        "record_precision": 0.9566,
+        "records": 2348,
+        "objects": 3224
+      },
+      "0.9": {
+        "coverage": 0.6743,
+        "accuracy": 0.9706,
+        "missed": 0.0484,
+        "record_precision": 0.9679,
+        "records": 2180,
+        "objects": 3224
+      }
+    },
+    "no_frame_phash_le6": {
+      "0.55": {
+        "coverage": 0.8203,
+        "accuracy": 0.8967,
+        "missed": 0.0557,
+        "record_precision": 0.8621,
+        "records": 1914,
+        "objects": 2243
+      },
+      "0.67": {
+        "coverage": 0.7896,
+        "accuracy": 0.9159,
+        "missed": 0.0557,
+        "record_precision": 0.8927,
+        "records": 1817,
+        "objects": 2243
+      },
+      "0.86": {
+        "coverage": 0.704,
+        "accuracy": 0.95,
+        "missed": 0.0557,
+        "record_precision": 0.944,
+        "records": 1589,
+        "objects": 2243
+      },
+      "0.9": {
+        "coverage": 0.658,
+        "accuracy": 0.9627,
+        "missed": 0.0557,
+        "record_precision": 0.9588,
+        "records": 1482,
+        "objects": 2243
+      }
+    },
+    "no_object_cos_ge0.95_any": {
+      "0.55": {
+        "coverage": 0.8466,
+        "accuracy": 0.92,
+        "missed": 0.0443,
+        "record_precision": 0.8913,
+        "records": 2621,
+        "objects": 2999
+      },
+      "0.67": {
+        "coverage": 0.8226,
+        "accuracy": 0.9347,
+        "missed": 0.0443,
+        "record_precision": 0.9158,
+        "records": 2518,
+        "objects": 2999
+      },
+      "0.86": {
+        "coverage": 0.7513,
+        "accuracy": 0.9605,
+        "missed": 0.0443,
+        "record_precision": 0.9558,
+        "records": 2264,
+        "objects": 2999
+      },
+      "0.9": {
+        "coverage": 0.7026,
+        "accuracy": 0.9706,
+        "missed": 0.0443,
+        "record_precision": 0.9678,
+        "records": 2113,
+        "objects": 2999
+      }
+    },
+    "no_object_cos_ge0.90_any": {
+      "0.55": {
+        "coverage": 0.82,
+        "accuracy": 0.8959,
+        "missed": 0.0551,
+        "record_precision": 0.86,
+        "records": 1922,
+        "objects": 2250
+      },
+      "0.67": {
+        "coverage": 0.7893,
+        "accuracy": 0.9155,
+        "missed": 0.0551,
+        "record_precision": 0.8914,
+        "records": 1824,
+        "objects": 2250
+      },
+      "0.86": {
+        "coverage": 0.7049,
+        "accuracy": 0.9464,
+        "missed": 0.0551,
+        "record_precision": 0.9411,
+        "records": 1595,
+        "objects": 2250
+      },
+      "0.9": {
+        "coverage": 0.6507,
+        "accuracy": 0.9597,
+        "missed": 0.0551,
+        "record_precision": 0.9564,
+        "records": 1469,
+        "objects": 2250
+      }
+    },
+    "no_object_cos_ge0.95_mean": {
+      "0.55": {
+        "coverage": 0.8263,
+        "accuracy": 0.9219,
+        "missed": 0.0484,
+        "record_precision": 0.8937,
+        "records": 2748,
+        "objects": 3224
+      },
+      "0.67": {
+        "coverage": 0.7999,
+        "accuracy": 0.936,
+        "missed": 0.0484,
+        "record_precision": 0.9179,
+        "records": 2630,
+        "objects": 3224
+      },
+      "0.86": {
+        "coverage": 0.7249,
+        "accuracy": 0.9611,
+        "missed": 0.0484,
+        "record_precision": 0.9566,
+        "records": 2348,
+        "objects": 3224
+      },
+      "0.9": {
+        "coverage": 0.6743,
+        "accuracy": 0.9706,
+        "missed": 0.0484,
+        "record_precision": 0.9679,
+        "records": 2180,
+        "objects": 3224
+      }
+    }
+  },
+  "object_cos_share": {
+    "0.8": 0.4435,
+    "0.85": 0.21,
+    "0.9": 0.0679,
+    "0.95": 0.0186
+  },
+  "images_with_object_cos_ge": {
+    "0.8": 403,
+    "0.85": 263,
+    "0.9": 131,
+    "0.95": 38
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "steps": 400,
+  "seed": 2,
+  "P1": {
+    "random_approvals": 400,
+    "executed_changes": 42,
+    "mismatches": 0
+  },
+  "P2": {
+    "submissions": 370,
+    "accepted": 14,
+    "rejected": 356,
+    "mismatches": 0
+  },
+  "revert_reasons_seen_in_property_tests": {
+    "V3: caller is not an administrator": 100,
+    "V3: quorum unreachable without the operator": 8,
+    "V3: already approved": 15,
+    "V3: insufficient signatures": 50,
+    "V3: model not approved": 85,
+    "V3: unknown signer": 87,
+    "V3: signers not unique or not sorted": 6,
+    "V3: caller is not a relayer": 61,
+    "V3: stale observation": 36,
+    "V3: observation in future": 29,
+    "V3: replayed submission": 2,
+    "V3: zero registry address": 1,
+    "V3: admin threshold must be >= 2": 1,
+    "V3: bad admin": 1,
+    "V3: invalid threshold": 2,
+    "V3: give 0 or 3 channel operators": 1,
+    "V3: bad channel": 1,
+    "V3: zero relayer": 1,
+    "V3: zero signer": 1,
+    "V3: zero admin": 1,
+    "V3: admin threshold out of range": 1,
+    "V3: bad signature length": 1,
+    "V3: bad signature v": 1,
+    "V3: invalid signature": 1
+  },
+  "require_statements": 27,
+  "require_statements_triggered": 26,
+  "not_triggered": [
+    "V3: threshold above signer count"
+  ]
+}

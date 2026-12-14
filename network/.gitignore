@@ -1,0 +1,7 @@
+# Generated blockchain data; regenerate with generate_network.sh
+networkFiles/
+networkFiles*/
+testout/
+out_*/
+out_unique_*/
+nodes/*/data/

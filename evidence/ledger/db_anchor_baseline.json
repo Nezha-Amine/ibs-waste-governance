@@ -1,0 +1,88 @@
+{
+  "generated_utc": "2026-12-04T01:18:32.447690+00:00",
+  "checkpoint_every_K_records": 10,
+  "B3_signed_log_with_witnesses": {
+    "latency": {
+      "writes": 300,
+      "median_ms": 6.053,
+      "p95_ms": 10.971,
+      "mean_ms_including_checkpoints": 6.729,
+      "checkpoint_ms_median": 4.91,
+      "checkpoints": 30
+    },
+    "tamper": [
+      {
+        "case": "T1 outsider edits a disposition (no operator key)",
+        "detected_by_fresh_auditor": true,
+        "audit": "record content does not match its hash"
+      },
+      {
+        "case": "T2 insider edits a disposition, no re-signing",
+        "detected_by_fresh_auditor": true,
+        "audit": "record content does not match its hash"
+      },
+      {
+        "case": "T3 insider rewrites a past disposition and re-signs",
+        "detected_by_fresh_auditor": true,
+        "audit": "chain head at record 20 differs from the published checkpoint"
+      },
+      {
+        "case": "T4 insider deletes a batch rejection and rebuilds",
+        "detected_by_fresh_auditor": true,
+        "audit": "chain head at record 20 differs from the published checkpoint"
+      },
+      {
+        "case": "T5 insider rewrites a record after the last checkpoint and re-signs",
+        "detected_by_fresh_auditor": false,
+        "audit": "chain, signatures and all published checkpoints verify"
+      },
+      {
+        "case": "T6 insider never records a decision (omission)",
+        "detected_by_fresh_auditor": false,
+        "audit": "nothing to check: no centralized design can show that a record is missing"
+      }
+    ]
+  },
+  "B4_signed_log_anchored_on_ledger": {
+    "latency": {
+      "writes": 300,
+      "median_ms": 9.635,
+      "p95_ms": 1961.366,
+      "mean_ms_including_checkpoints": 204.241,
+      "checkpoint_ms_median": 1957.78,
+      "checkpoints": 30
+    },
+    "tamper": [
+      {
+        "case": "T1 outsider edits a disposition (no operator key)",
+        "detected_by_fresh_auditor": true,
+        "audit": "record content does not match its hash"
+      },
+      {
+        "case": "T2 insider edits a disposition, no re-signing",
+        "detected_by_fresh_auditor": true,
+        "audit": "record content does not match its hash"
+      },
+      {
+        "case": "T3 insider rewrites a past disposition and re-signs",
+        "detected_by_fresh_auditor": true,
+        "audit": "chain head at record 20 differs from the published checkpoint"
+      },
+      {
+        "case": "T4 insider deletes a batch rejection and rebuilds",
+        "detected_by_fresh_auditor": true,
+        "audit": "chain head at record 20 differs from the published checkpoint"
+      },
+      {
+        "case": "T5 insider rewrites a record after the last checkpoint and re-signs",
+        "detected_by_fresh_auditor": false,
+        "audit": "chain, signatures and all published checkpoints verify"
+      },
+      {
+        "case": "T6 insider never records a decision (omission)",
+        "detected_by_fresh_auditor": false,
+        "audit": "nothing to check: no centralized design can show that a record is missing"
+      }
+    ]
+  }
+}

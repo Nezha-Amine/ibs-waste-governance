@@ -1,0 +1,84 @@
+{
+ "0.55": {
+  "mean_sd_percent": {
+   "missed": [
+    4.74,
+    0.62
+   ],
+   "review": [
+    11.93,
+    0.44
+   ],
+   "agree": [
+    95.18,
+    0.64
+   ],
+   "mat": [
+    91.68,
+    0.65
+   ],
+   "reuse_ineligible": [
+    0.0,
+    0.0
+   ]
+  },
+  "committed_split_by_seed_percent": {
+   "0": {
+    "REUSE": 55.3,
+    "RECYCLE": 11.1,
+    "DISPOSE": 33.6
+   },
+   "1": {
+    "REUSE": 54.9,
+    "RECYCLE": 11.1,
+    "DISPOSE": 34.0
+   },
+   "2": {
+    "REUSE": 54.0,
+    "RECYCLE": 10.9,
+    "DISPOSE": 35.1
+   }
+  }
+ },
+ "0.86": {
+  "mean_sd_percent": {
+   "missed": [
+    4.74,
+    0.62
+   ],
+   "review": [
+    22.73,
+    0.51
+   ],
+   "agree": [
+    97.83,
+    0.26
+   ],
+   "mat": [
+    95.77,
+    0.33
+   ],
+   "reuse_ineligible": [
+    0.0,
+    0.0
+   ]
+  },
+  "committed_split_by_seed_percent": {
+   "0": {
+    "REUSE": 58.5,
+    "RECYCLE": 12.0,
+    "DISPOSE": 29.4
+   },
+   "1": {
+    "REUSE": 58.1,
+    "RECYCLE": 12.2,
+    "DISPOSE": 29.6
+   },
+   "2": {
+    "REUSE": 57.7,
+    "RECYCLE": 12.1,
+    "DISPOSE": 30.2
+   }
+  }
+ }
+}

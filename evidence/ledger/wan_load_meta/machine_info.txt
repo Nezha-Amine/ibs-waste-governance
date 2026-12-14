@@ -1,0 +1,5 @@
+kernel: 6.8.0-1070-azure
+cpus: 2
+               total        used        free      shared  buff/cache   available
+Mem:               7           2           0           0           5           5
+docker 29.9.2-2

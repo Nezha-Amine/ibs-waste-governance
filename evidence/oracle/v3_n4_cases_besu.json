@@ -1,0 +1,339 @@
+{
+  "generated_utc": "2026-12-08T01:52:58.318390+00:00",
+  "backend": "besu",
+  "chain_id": 1337,
+  "signers": {
+    "0x0112a931Cda7682F87A48a8aB399c548D4550b3A": "recycler",
+    "0x36252Ee596d692fC33f9B76383F4500D4930b95E": "regulator",
+    "0x5c0DDC4Bc88Bf112619fEDE87B15409390D41D06": "manufacturer",
+    "0xda849Ea8780c1D577062a40b85427a5AC45cCF55": "contractor"
+  },
+  "pair_hash": "keccak256(abi.encode(detectorHash, ruleFileHash))",
+  "summary": {
+    "cases": 38,
+    "negative": 18,
+    "negative_rejected": 18,
+    "positive": 20,
+    "positive_accepted": 20,
+    "all_as_expected": true,
+    "by_group": {
+      "positive_control": "4/4",
+      "signer_absent": "12/12",
+      "collusion": "3/3",
+      "compromised_key": "3/3",
+      "replay": "2/2",
+      "stale_input": "2/2",
+      "signature_encoding": "2/2",
+      "input_binding": "1/1",
+      "payload_tampering": "1/1",
+      "model_pair": "2/2",
+      "revocation": "6/6"
+    }
+  },
+  "cases": [
+    {
+      "group": "positive_control",
+      "case": "channel 1: two non-operator signers",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "positive_control",
+      "case": "channel 2: two non-operator signers",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "positive_control",
+      "case": "channel 3: two non-operator signers",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "signer_absent",
+      "case": "recycler absent, channel 1: remaining non-operators sign",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "signer_absent",
+      "case": "recycler absent, channel 2: remaining non-operators sign",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "signer_absent",
+      "case": "recycler absent, channel 3: remaining non-operators sign",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "signer_absent",
+      "case": "regulator absent, channel 1: remaining non-operators sign",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "signer_absent",
+      "case": "regulator absent, channel 2: remaining non-operators sign",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "signer_absent",
+      "case": "regulator absent, channel 3: remaining non-operators sign",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "signer_absent",
+      "case": "manufacturer absent, channel 1: remaining non-operators sign",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "signer_absent",
+      "case": "manufacturer absent, channel 2: remaining non-operators sign",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "signer_absent",
+      "case": "manufacturer absent, channel 3: remaining non-operators sign",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "signer_absent",
+      "case": "contractor absent, channel 1: remaining non-operators sign",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "signer_absent",
+      "case": "contractor absent, channel 2: remaining non-operators sign",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "signer_absent",
+      "case": "contractor absent, channel 3: remaining non-operators sign",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "collusion",
+      "case": "channel 1: operator key + one non-operator signer",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: insufficient signatures)', '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000"
+    },
+    {
+      "group": "collusion",
+      "case": "channel 2: operator key + one non-operator signer",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: insufficient signatures)', '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000"
+    },
+    {
+      "group": "collusion",
+      "case": "channel 3: operator key + one non-operator signer",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: insufficient signatures)', '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000"
+    },
+    {
+      "group": "positive_control",
+      "case": "disposition, pair hash approved",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "compromised_key",
+      "case": "relayer + ONE signer key",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: insufficient signatures)', '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000"
+    },
+    {
+      "group": "compromised_key",
+      "case": "relayer + attacker-made signature",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: unknown signer)', '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000"
+    },
+    {
+      "group": "compromised_key",
+      "case": "unregistered account submits",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: caller is not a relayer)', '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000"
+    },
+    {
+      "group": "replay",
+      "case": "identical resubmission",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: replayed submission)', '0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000"
+    },
+    {
+      "group": "replay",
+      "case": "cross-chain attestation",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: unknown signer)', '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000"
+    },
+    {
+      "group": "stale_input",
+      "case": "observation 2 h old",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: stale observation)', '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000"
+    },
+    {
+      "group": "stale_input",
+      "case": "observation 1 h in the future",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: observation in future)', '0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000"
+    },
+    {
+      "group": "signature_encoding",
+      "case": "high-s signature",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: malleable signature)', '0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000"
+    },
+    {
+      "group": "signature_encoding",
+      "case": "same signature twice",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: signers not unique or not sorted)', '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000"
+    },
+    {
+      "group": "input_binding",
+      "case": "signatures over image A with hash of image B",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: unknown signer)', '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000"
+    },
+    {
+      "group": "payload_tampering",
+      "case": "signed REUSE submitted as DISPOSE",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: unknown signer)', '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000"
+    },
+    {
+      "group": "model_pair",
+      "case": "A25: pair hash with an unapproved detector (rule file approved)",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: model not approved)', '0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000"
+    },
+    {
+      "group": "model_pair",
+      "case": "rule-file hash alone (detector not bound)",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: model not approved)', '0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000"
+    },
+    {
+      "group": "revocation",
+      "case": "2-of-3 administrators revoke a compromised signer, no replacement: executed",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "revocation",
+      "case": "attestation including the revoked signer",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: unknown signer)', '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000"
+    },
+    {
+      "group": "revocation",
+      "case": "after revocation, channel 1 commits with remaining signers",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "revocation",
+      "case": "after revocation, channel 2 commits with remaining signers",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "revocation",
+      "case": "after revocation, channel 3 commits with remaining signers",
+      "accepted": true,
+      "expected_accepted": true,
+      "outcome_as_expected": true,
+      "revert_reason": null
+    },
+    {
+      "group": "revocation",
+      "case": "second revocation (would leave a channel below quorum): refused",
+      "accepted": false,
+      "expected_accepted": false,
+      "outcome_as_expected": true,
+      "revert_reason": "('Execution reverted (V3: quorum unreachable without the operator)', '0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000"
+    }
+  ]
+}

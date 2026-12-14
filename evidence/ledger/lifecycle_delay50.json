@@ -1,0 +1,70 @@
+{
+  "generated_utc": "2026-11-24T03:11:14.598565+00:00",
+  "label": "delay50",
+  "n_components": 30,
+  "event_latency": {
+    "register": {
+      "n": 30,
+      "median_ms": 1845.7,
+      "p95_ms": 1868.2,
+      "mean_ms": 1827.8
+    },
+    "dispatched": {
+      "n": 30,
+      "median_ms": 1841.5,
+      "p95_ms": 1870.6,
+      "mean_ms": 1822.5
+    },
+    "delivered": {
+      "n": 30,
+      "median_ms": 1853.7,
+      "p95_ms": 1867.7,
+      "mean_ms": 1842.6
+    },
+    "installed": {
+      "n": 30,
+      "median_ms": 1847.5,
+      "p95_ms": 1864.3,
+      "mean_ms": 1828.3
+    },
+    "decommissioned": {
+      "n": 30,
+      "median_ms": 1850.7,
+      "p95_ms": 1863.3,
+      "mean_ms": 1831.5
+    },
+    "hotspot": {
+      "n": 30,
+      "median_ms": 1756.2,
+      "p95_ms": 1835.5,
+      "mean_ms": 1759.2
+    },
+    "disposition": {
+      "n": 30,
+      "median_ms": 1756.4,
+      "p95_ms": 1841.7,
+      "mean_ms": 1764.2
+    },
+    "certificate": {
+      "n": 30,
+      "median_ms": 1846.8,
+      "p95_ms": 1872.1,
+      "mean_ms": 1839.7
+    }
+  },
+  "lifecycle_total": {
+    "n": 30,
+    "median_ms": 16006.6,
+    "p95_ms": 16057.7,
+    "mean_ms": 15999.2
+  },
+  "provenance_reconstruction_regulator": {
+    "n": 30,
+    "median_ms": 58.6,
+    "p95_ms": 63.6,
+    "mean_ms": 58.6,
+    "complete_and_ordered": "30 of 30"
+  },
+  "cross_node_block_hash_agreement": "30 of 30 heights",
+  "blocks_used": 240
+}

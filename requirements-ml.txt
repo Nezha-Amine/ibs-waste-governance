@@ -1,0 +1,30 @@
+# Stage A, Stage B and Stage C analysis.
+# Stage A: the local Python 3.13 virtual environment (research/.venv package metadata).
+# The shipped models/xgboost_tuned.joblib records XGBoost 3.2.0.
+# Stage B ran on Kaggle (Python 3.13.16, Tesla T4) with its own package set;
+# see stage_b/outputs/*/pip_freeze.txt. Ultralytics 8.4.215 for the reported
+# training run; later notebooks recorded 8.4.216, 8.4.218, 8.4.223 and 8.4.230;
+# the Site A re-split did not record its version.
+
+# --- Stage A ---
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+scipy==1.17.1
+joblib==1.5.3
+xgboost==3.2.0
+shap==0.52.0
+matplotlib==3.10.9
+openpyxl  # used by stage_a/ibs_real_data_validator.py; version not recorded
+
+# --- Stage B (Kaggle, from stage_b/outputs/v2_three_seeds/pip_freeze.txt) ---
+# The Kaggle runs used numpy 2.1.3, pandas 2.3.3, scikit-learn 1.6.1 and
+# xgboost 3.4.1, which differ from the Stage A pins above.
+ultralytics==8.4.215
+torch==2.11.0  # Kaggle build 2.11.0+cu130
+Pillow==13.0.0
+PyYAML==6.0.3
+ImageHash==4.3.2
+
+# --- Utilities used by conversion / GSA ---
+SALib>=1.5.0  # version not recorded

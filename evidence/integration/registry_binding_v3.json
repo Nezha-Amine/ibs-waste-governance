@@ -1,0 +1,48 @@
+{
+  "generated_utc": "2026-12-04T03:55:41.512773+00:00",
+  "n_components": 200,
+  "substituted": 45,
+  "threshold": 0.55,
+  "tx_ok": "200 of 200",
+  "onchain_matches_offchain": "200 of 200",
+  "write_latency_ms": {
+    "median": 1957.5,
+    "p95": 2036.3
+  },
+  "elapsed_s": 218.3,
+  "contract": "GovernanceEngineV3",
+  "rules": "stage_c_disposition_v3.py",
+  "decisions_committed": {
+    "REUSE": 71,
+    "RECYCLE": 15,
+    "DISPOSE": 38
+  },
+  "routes_all": {
+    "committed": 0.62,
+    "low_conf": 0.115,
+    "mismatch": 0.215,
+    "missed": 0.05
+  },
+  "correct_registration": {
+    "n": 155,
+    "committed": 0.8,
+    "mismatch_review": 0.071,
+    "committed_wrong_material": 0.0
+  },
+  "substituted_registration": {
+    "n": 45,
+    "caught_to_review": 1.0,
+    "caught_by_mismatch_rule": 0.7111,
+    "committed": 0.0
+  },
+  "with_registry_check": {
+    "committed_share": 0.62,
+    "committed_wrong_material": 0.0,
+    "committed_with_wrong_registry": 0.0
+  },
+  "without_registry_check": {
+    "committed_share": 0.835,
+    "committed_wrong_material": 0.0898,
+    "committed_with_wrong_registry": 0.1916
+  }
+}

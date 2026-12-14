@@ -1,0 +1,113 @@
+{
+ "images_per_split": {
+  "train": 1984,
+  "val": 570,
+  "test": 573
+ },
+ "objects_per_split": {
+  "train": 10058,
+  "val": 3237,
+  "test": 3224
+ },
+ "objects_per_class_per_split": {
+  "train": {
+   "brick": 1370,
+   "concrete": 1407,
+   "tile": 1344,
+   "foam": 746,
+   "general_w": 742,
+   "pipes": 715,
+   "plastic": 675,
+   "gypsum_board": 1184,
+   "wood": 1131,
+   "stone": 744
+  },
+  "val": {
+   "brick": 372,
+   "concrete": 364,
+   "tile": 346,
+   "general_w": 288,
+   "wood": 485,
+   "stone": 245,
+   "foam": 295,
+   "gypsum_board": 276,
+   "plastic": 306,
+   "pipes": 260
+  },
+  "test": {
+   "brick": 351,
+   "concrete": 384,
+   "tile": 375,
+   "general_w": 266,
+   "plastic": 266,
+   "foam": 300,
+   "gypsum_board": 317,
+   "pipes": 256,
+   "wood": 439,
+   "stone": 270
+  }
+ },
+ "raw_label_names": {
+  "brick": 2093,
+  "concrete": 2155,
+  "tile": 2065,
+  "general_w": 1296,
+  "plastic": 1247,
+  "foam": 1341,
+  "gypsum_board": 1777,
+  "pipes": 1231,
+  "wood": 2055,
+  "stone": 1259
+ },
+ "issues": {
+  "duplicate_box": 1
+ },
+ "issue_examples": {
+  "duplicate_box": [
+   "gen-1029.jpg"
+  ]
+ },
+ "test_counts_match_paper": {
+  "brick": [
+   351,
+   351
+  ],
+  "concrete": [
+   384,
+   384
+  ],
+  "foam": [
+   300,
+   300
+  ],
+  "general_w": [
+   266,
+   266
+  ],
+  "gypsum_board": [
+   317,
+   317
+  ],
+  "pipes": [
+   256,
+   256
+  ],
+  "plastic": [
+   266,
+   266
+  ],
+  "stone": [
+   270,
+   270
+  ],
+  "tile": [
+   375,
+   375
+  ],
+  "wood": [
+   439,
+   439
+  ]
+ },
+ "test_counts_all_match": true
+}

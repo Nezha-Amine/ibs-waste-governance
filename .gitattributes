@@ -1,0 +1,19 @@
+# Files whose bytes must not change on checkout or commit (no line-ending conversion).
+# The Stage C rule files are hashed to give the approved Stage C model hash, the model
+# files are listed in models/SHA256SUMS.txt, the contract artifacts hold the deployed
+# bytecode, and the evidence JSON files are the recorded results.
+
+# Stage C rule files
+stage_c/stage_c_disposition*.py -text
+scripts/stage_c_disposition*.py -text
+
+# Model files
+models/** -text
+stage_a/outputs/milestone2_xgboost_shap/*.joblib -text
+
+# Contract artifacts
+contracts/build/contracts_artifact*.json -text
+scripts/contracts_artifact*.json -text
+
+# Evidence JSON
+evidence/**/*.json -text

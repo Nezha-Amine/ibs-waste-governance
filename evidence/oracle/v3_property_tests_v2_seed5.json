@@ -1,0 +1,112 @@
+{
+  "steps": 1000,
+  "seed": 5,
+  "P1": {
+    "random_approvals": 1000,
+    "executed_changes": 86,
+    "threshold_changes_executed": {
+      "2": 2,
+      "3": 1
+    },
+    "signer_changes_executed": 8,
+    "threshold_changes_that_changed_k": 2,
+    "mismatches": 0
+  },
+  "P2": {
+    "submissions": 941,
+    "accepted": 413,
+    "rejected": 528,
+    "unscored_near_freshness_limit": 0,
+    "constructed_valid": 378,
+    "mismatches": 0
+  },
+  "P4_freshness_boundaries": {
+    "cases": [
+      {
+        "kind": "age",
+        "offset_s": -1,
+        "block_ts": 1796840613,
+        "predicted_ts": 1796840613,
+        "expected": false,
+        "accepted": false,
+        "revert": null
+      },
+      {
+        "kind": "age",
+        "offset_s": 0,
+        "block_ts": 1796840614,
+        "predicted_ts": 1796840614,
+        "expected": true,
+        "accepted": true,
+        "revert": null
+      },
+      {
+        "kind": "age",
+        "offset_s": 1,
+        "block_ts": 1796840615,
+        "predicted_ts": 1796840615,
+        "expected": true,
+        "accepted": true,
+        "revert": null
+      },
+      {
+        "kind": "skew",
+        "offset_s": -1,
+        "block_ts": 1796840616,
+        "predicted_ts": 1796840616,
+        "expected": true,
+        "accepted": true,
+        "revert": null
+      },
+      {
+        "kind": "skew",
+        "offset_s": 0,
+        "block_ts": 1796840617,
+        "predicted_ts": 1796840617,
+        "expected": true,
+        "accepted": true,
+        "revert": null
+      },
+      {
+        "kind": "skew",
+        "offset_s": 1,
+        "block_ts": 1796840618,
+        "predicted_ts": 1796840618,
+        "expected": false,
+        "accepted": false,
+        "revert": null
+      }
+    ],
+    "mismatches": 0
+  },
+  "revert_reasons_seen_in_property_tests": {
+    "V3: caller is not an administrator": 274,
+    "V3: already approved": 49,
+    "V3: quorum unreachable without the operator": 3,
+    "V3: stale observation": 52,
+    "V3: unknown signer": 162,
+    "V3: caller is not a relayer": 87,
+    "V3: replayed submission": 65,
+    "V3: model not approved": 97,
+    "V3: insufficient signatures": 62,
+    "V3: signers not unique or not sorted": 3,
+    "V3: zero registry address": 1,
+    "V3: admin threshold must be >= 2": 1,
+    "V3: bad admin": 1,
+    "V3: invalid threshold": 2,
+    "V3: give 0 or 3 channel operators": 1,
+    "V3: bad channel": 1,
+    "V3: zero relayer": 1,
+    "V3: zero signer": 1,
+    "V3: zero admin": 1,
+    "V3: admin threshold out of range": 1,
+    "V3: bad signature length": 1,
+    "V3: bad signature v": 1,
+    "V3: invalid signature": 1
+  },
+  "require_statements": 27,
+  "require_statements_triggered": 26,
+  "not_triggered": [
+    "V3: threshold above signer count"
+  ]
+}

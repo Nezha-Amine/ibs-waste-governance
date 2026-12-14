@@ -1,0 +1,70 @@
+{
+  "milestone": "M2 XGBoost + SHAP",
+  "xgboost": {
+    "best_params": {
+      "subsample": 0.8,
+      "reg_lambda": 5.0,
+      "reg_alpha": 0,
+      "n_estimators": 100,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "colsample_bytree": 1.0
+    },
+    "metrics": {
+      "train_accuracy": 0.8451,
+      "test_accuracy": 0.7765,
+      "overfit_gap": 0.0686,
+      "precision": 0.8435,
+      "recall": 0.7848,
+      "f1": 0.8131,
+      "roc_auc": 0.8536,
+      "brier_score": 0.1545
+    },
+    "cross_validation": {
+      "accuracy": {
+        "mean": 0.7765,
+        "std": 0.0189
+      },
+      "precision": {
+        "mean": 0.8312,
+        "std": 0.0095
+      },
+      "recall": {
+        "mean": 0.8025,
+        "std": 0.0395
+      },
+      "f1": {
+        "mean": 0.816,
+        "std": 0.0204
+      },
+      "roc_auc": {
+        "mean": 0.8542,
+        "std": 0.0144
+      }
+    },
+    "confusion_matrix": {
+      "TN": 74,
+      "FP": 23,
+      "FN": 34,
+      "TP": 124
+    }
+  },
+  "shap": {
+    "model_used": "XGBoost",
+    "top5_features_shap": [
+      "material",
+      "component_type",
+      "delivery_distance_km",
+      "supplier_quality_score",
+      "batch_size"
+    ],
+    "top5_mean_abs_shap": [
+      0.761,
+      0.596,
+      0.2974,
+      0.2891,
+      0.2077
+    ]
+  },
+  "winner": "XGBoost"
+}

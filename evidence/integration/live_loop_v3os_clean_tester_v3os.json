@@ -1,0 +1,102 @@
+{
+  "generated_utc": "2026-12-09T13:38:22.491290+00:00",
+  "script": "live_loop_v3os.py",
+  "backend": "tester",
+  "artifact": "contracts_artifact_v3os.json",
+  "argv": [
+    "--backend",
+    "tester",
+    "--all-verify",
+    "--exclude-operator",
+    "--tamper",
+    "0",
+    "--label",
+    "clean_tester_v3os",
+    "--sample",
+    "${IBS_SAMPLE}"
+  ],
+  "n_components": 40,
+  "contract": "GovernanceEngineV3 (one disposition per component)",
+  "rules": "stage_c_disposition_v3.py",
+  "threshold": 0.55,
+  "dead_band": 0.005,
+  "input_hash": "sha256(image bytes || json(box, sort_keys, separators=(',',':')))",
+  "substituted_registrations": 5,
+  "tampered_components": [],
+  "model_hashes": {
+    "stage_a": "699fa08b07fdbbd5492e596e3c0d6d7f60cccfb9c6e73dc954a07664bb69078a",
+    "stage_b": "105a6271ceec716866ad7247ca88b4e2e8cf20b685dd8e21fa3a35c8d1687ace"
+  },
+  "counts": {
+    "accepted_onchain": 40,
+    "refused_onchain": 0,
+    "revert_reasons": {},
+    "decisions_accepted": {
+      "DISPOSE": 18,
+      "REUSE": 13,
+      "RECYCLE": 1,
+      "MANUAL_REVIEW": 8
+    },
+    "routes": {
+      "committed": 32,
+      "dead_band": 1,
+      "mismatch": 6,
+      "missed": 1
+    },
+    "sent_to_review": {
+      "dead_band": 1,
+      "mismatch": 6,
+      "missed": 1
+    },
+    "dead_band": 1,
+    "verifier_refusals": {},
+    "components_with_any_verifier_refusal": 0,
+    "onchain_matches_offchain": 40,
+    "alt_box_exists_all_components": 25,
+    "alt_box_exists_honest_not_committed": 3,
+    "honest_not_committed": 8
+  },
+  "honest": {
+    "n": 40,
+    "verifier_agreed": 1.0,
+    "written": 1.0,
+    "onchain_matches_offchain": 1.0,
+    "hotspot_written": 1.0,
+    "routes": {
+      "committed": 0.8,
+      "low_conf": 0.0,
+      "mismatch": 0.15,
+      "missed": 0.025,
+      "dead_band": 0.025
+    },
+    "committed_wrong_material": 0.0,
+    "substituted_caught": 1.0
+  },
+  "tampered": {
+    "type": "none",
+    "n_targeted": 0,
+    "n_mounted": 0,
+    "n_not_mountable": 0,
+    "n_refused_by_at_least_one_verifier": 0,
+    "n_refused_by_all_verifiers": 0,
+    "n_submitted": 0,
+    "n_accepted_onchain": 0,
+    "n_accepted_with_changed_outcome": 0,
+    "verifier_refused": 0.0,
+    "rejected_by_contract": 0.0
+  },
+  "latency_ms": {
+    "inference_cpu_median": 489.6,
+    "end_to_end_median": 4698.5,
+    "end_to_end_p95": 6729.5
+  },
+  "mode": "all three signers recompute; operator only relays",
+  "exclude_operator": true,
+  "tamper_match": false,
+  "tamper_decision": false,
+  "tamper_box": false,
+  "n_signers": 3,
+  "absent_signer": null,
+  "disposition_model_hash": "stage_c",
+  "tampered_committed_wrong_material": 0
+}

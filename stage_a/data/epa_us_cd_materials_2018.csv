@@ -1,0 +1,9 @@
+material,generated_ktons,next_use_ktons,landfill_ktons,recovery_rate_pct
+concrete,380780,278810,101970,73.2
+asphalt_concrete,78270,72870,5400,93.1
+wood,75430,31440,43990,41.7
+asphalt_shingles,14400,2790,11610,19.4
+drywall_plaster,16690,3680,13010,22.0
+brick_clay_tile,12260,6430,5830,52.4
+steel,6350,5590,760,88.0
+TOTAL,600330,401610,182570,

@@ -1,0 +1,47 @@
+{
+  "validation_near_duplicates": {
+    "val_images": 570,
+    "val_near_duplicates_le6": 314,
+    "threshold_90_all": 0.55,
+    "threshold_95_all": 0.86,
+    "threshold_90_without_near_dups": 0.7,
+    "threshold_95_without_near_dups": 0.88,
+    "test_at_90_without_near_dups": {
+      "t": 0.7,
+      "coverage": 0.7934,
+      "accuracy": 0.9406,
+      "missed": 0.0471,
+      "deferred": 0.1594,
+      "errors_intercepted": 0.5903,
+      "records": 2594,
+      "record_precision": 0.926,
+      "wrong_label": 0.0574,
+      "duplicate": 0.0019,
+      "background": 0.0146
+    },
+    "test_at_95_without_near_dups": {
+      "t": 0.88,
+      "coverage": 0.7053,
+      "accuracy": 0.9666,
+      "missed": 0.0471,
+      "deferred": 0.2475,
+      "errors_intercepted": 0.7951,
+      "records": 2277,
+      "record_precision": 0.964,
+      "wrong_label": 0.0325,
+      "duplicate": 0.0,
+      "background": 0.0035
+    }
+  },
+  "cpu_vs_gpu": {
+    "objects": 3224,
+    "label_agreement": 1.0,
+    "label_disagreements": 0,
+    "conf_diff_max": 5.036592483520508e-06,
+    "conf_diff_p99": 2.251267433166503e-06,
+    "share_within_1e-3": 1.0,
+    "gpu": "Tesla T4",
+    "ultralytics": "8.4.230",
+    "torch": "2.11.0+cu130"
+  }
+}

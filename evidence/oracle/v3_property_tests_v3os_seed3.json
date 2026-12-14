@@ -1,0 +1,127 @@
+{
+  "steps": 1000,
+  "seed": 3,
+  "P1": {
+    "random_approvals": 1000,
+    "executed_changes": 85,
+    "threshold_changes_executed": {
+      "2": 9,
+      "3": 4
+    },
+    "signer_changes_executed": 12,
+    "threshold_changes_that_changed_k": 6,
+    "mismatches": 0
+  },
+  "P2": {
+    "submissions": 941,
+    "accepted": 349,
+    "rejected": 592,
+    "unscored_near_freshness_limit": 0,
+    "constructed_valid": 390,
+    "mismatches": 0
+  },
+  "P5_one_shot_disposition": {
+    "repeat_attempts_fresh_attestation": 86,
+    "repeat_attempts_otherwise_valid": 68,
+    "repeat_rejected_already_recorded": 68,
+    "repeat_accepted": 0,
+    "exact_replays_for_decided_component": 35,
+    "record_checks": 1019,
+    "record_mismatches": 0,
+    "components_decided": 135
+  },
+  "P4_freshness_boundaries": {
+    "cases": [
+      {
+        "kind": "age",
+        "offset_s": -1,
+        "block_ts": 1797023902,
+        "predicted_ts": 1797023902,
+        "expected": false,
+        "accepted": false,
+        "revert": null
+      },
+      {
+        "kind": "age",
+        "offset_s": 0,
+        "block_ts": 1797023903,
+        "predicted_ts": 1797023903,
+        "expected": true,
+        "accepted": true,
+        "revert": null
+      },
+      {
+        "kind": "age",
+        "offset_s": 1,
+        "block_ts": 1797023904,
+        "predicted_ts": 1797023904,
+        "expected": true,
+        "accepted": true,
+        "revert": null
+      },
+      {
+        "kind": "skew",
+        "offset_s": -1,
+        "block_ts": 1797023905,
+        "predicted_ts": 1797023905,
+        "expected": true,
+        "accepted": true,
+        "revert": null
+      },
+      {
+        "kind": "skew",
+        "offset_s": 0,
+        "block_ts": 1797023906,
+        "predicted_ts": 1797023906,
+        "expected": true,
+        "accepted": true,
+        "revert": null
+      },
+      {
+        "kind": "skew",
+        "offset_s": 1,
+        "block_ts": 1797023907,
+        "predicted_ts": 1797023907,
+        "expected": false,
+        "accepted": false,
+        "revert": null
+      }
+    ],
+    "mismatches": 0
+  },
+  "revert_reasons_seen_in_property_tests": {
+    "V3: caller is not an administrator": 246,
+    "V3: already approved": 51,
+    "V3: quorum unreachable without the operator": 6,
+    "V3: model not approved": 105,
+    "V3: caller is not a relayer": 78,
+    "V3: disposition already recorded": 75,
+    "V3: insufficient signatures": 80,
+    "V3: replayed submission": 63,
+    "V3: unknown signer": 113,
+    "V3: observation in future": 39,
+    "V3: stale observation": 36,
+    "V3: signers not unique or not sorted": 3,
+    "V3: zero registry address": 1,
+    "V3: admin threshold must be >= 2": 1,
+    "V3: bad admin": 1,
+    "V3: invalid threshold": 2,
+    "V3: give 0 or 3 channel operators": 1,
+    "V3: bad channel": 1,
+    "V3: zero relayer": 1,
+    "V3: zero signer": 1,
+    "V3: zero admin": 1,
+    "V3: admin threshold out of range": 1,
+    "V3: bad signature length": 1,
+    "V3: bad signature v": 1,
+    "V3: invalid signature": 1
+  },
+  "require_statements": 28,
+  "require_statements_triggered": 25,
+  "not_triggered": [
+    "V3: malleable signature",
+    "V3: needs consortium approval",
+    "V3: threshold above signer count"
+  ],
+  "artifact": "contracts_artifact_v3os.json"
+}
